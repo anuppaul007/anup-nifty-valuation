@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "model_version": "multiasset-research-v1",
-  "generated_at": "2026-11-28T21:34:59+00:00",
+  "generated_at": "2026-11-29T21:34:59+00:00",
   "status": "live",
   "source_latest_generated_at": "2026-11-27T22:02:29+00:00",
   "core_source": "V3.6 NIFTY equity/debt research signal; gold and silver are a diversification layer carved proportionally from both sleeves",
@@ -15,15 +15,15 @@
     "model_version": "3.13-reliability-1"
   },
   "core_allocation": {
-    "equity_pct": 44.643369550346016,
-    "debt_pct": 41.083484329795205,
-    "gold_pct": 11.163710986979032,
-    "silver_pct": 3.1094351328797494
+    "equity_pct": 44.63287918516271,
+    "debt_pct": 41.07383047172035,
+    "gold_pct": 11.19411698477535,
+    "silver_pct": 3.0991733583415852
   },
-  "core_total_pct": 100.0,
+  "core_total_pct": 99.99999999999999,
   "gold": {
-    "score": -0.3672578026041937,
-    "target_pct": 11.163710986979032,
+    "score": -0.3611766030449299,
+    "target_pct": 11.19411698477535,
     "range_pct": [
       8,
       18
@@ -42,8 +42,8 @@
         "asof": "2026-10-31"
       },
       "gold_12m_momentum": {
-        "value": -12.618843585183692,
-        "score": -0.5587006380873297,
+        "value": -11.925001729124196,
+        "score": -0.5343758398502743,
         "weight": 0.25,
         "asof": "2026-11-27"
       },
@@ -55,31 +55,31 @@
       }
     },
     "market": {
-      "price": 3639.60009765625,
+      "price": 3668.5,
       "asof": "2026-11-27",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "ma200": 4415.680495605468,
-      "vs_ma200_pct": -17.57555599236815,
-      "momentum_12m_pct": -12.618843585183692,
+      "ma200": 4415.824995117187,
+      "vs_ma200_pct": -16.923791045694614,
+      "momentum_12m_pct": -11.925001729124196,
       "three_year_high": 5318.39990234375,
-      "drawdown_from_3y_high_pct": -31.56588138375369,
-      "observations": 755
+      "drawdown_from_3y_high_pct": -31.02248669974329,
+      "observations": 754
     }
   },
   "silver": {
-    "score": -0.11158996203435735,
-    "target_pct": 3.1094351328797494,
+    "score": -0.11452189761668988,
+    "target_pct": 3.0991733583415852,
     "range_pct": [
       0,
       7
     ],
     "drivers": {
       "gold_silver_ratio": {
-        "value": 84.31440945849097,
-        "z": 0.3309324047781768,
-        "score": 0.21711044407297037,
+        "value": 83.94352725685975,
+        "z": 0.2997783843623158,
+        "score": 0.19723332798296409,
         "weight": 0.45,
-        "observations": 754
+        "observations": 753
       },
       "china_industrial": {
         "value": 49.3,
@@ -88,26 +88,26 @@
         "asof": "2026-10-31"
       },
       "silver_12m_momentum": {
-        "value": -18.423540104783786,
-        "score": -0.5470193702345584,
+        "value": -17.412504040626274,
+        "score": -0.5229683036018772,
         "weight": 0.25,
         "asof": "2026-11-27"
       }
     },
     "market": {
-      "price": 43.16699981689453,
+      "price": 43.70199966430664,
       "asof": "2026-11-27",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SI=F",
-      "ma200": 66.7316098022461,
-      "vs_ma200_pct": -35.312515395902246,
-      "momentum_12m_pct": -18.423540104783786,
+      "ma200": 66.73428480148316,
+      "vs_ma200_pct": -34.513421707734594,
+      "momentum_12m_pct": -17.412504040626274,
       "three_year_high": 115.08000183105469,
-      "drawdown_from_3y_high_pct": -62.48957322726964,
-      "observations": 755
+      "drawdown_from_3y_high_pct": -62.02467938046772,
+      "observations": 754
     }
   },
   "btc": {
-    "score": -0.2780918980792956,
+    "score": -0.2732908131497379,
     "tactical_signal_pct": 2.5,
     "range_pct": [
       0,
@@ -116,16 +116,16 @@
     "included_in_core_100pct": false,
     "drivers": {
       "price_vs_200d": {
-        "value": -17.503730495916127,
-        "score": -0.7039996964934604,
+        "value": -16.9147761636264,
+        "score": -0.6888367639581287,
         "weight": 0.3,
-        "asof": "2026-11-28"
+        "asof": "2026-11-29"
       },
       "btc_12m_momentum": {
-        "value": -34.938565000920285,
-        "score": -0.524341935268083,
+        "value": -34.51508187487773,
+        "score": -0.5192054610070519,
         "weight": 0.2,
-        "asof": "2026-11-28"
+        "asof": "2026-11-29"
       },
       "global_liquidity": {
         "value": -0.7288599508437469,
@@ -134,21 +134,21 @@
         "asof": "2026-11-27T22:02:29+00:00"
       },
       "drawdown_value": {
-        "value": -52.58342390848282,
-        "score": 0.8807655425331836,
+        "value": -52.31022679650037,
+        "score": 0.8776651838001911,
         "weight": 0.25,
-        "asof": "2026-11-28"
+        "asof": "2026-11-29"
       }
     },
     "market": {
-      "price": 59153.37890625,
-      "asof": "2026-11-28",
+      "price": 59494.19921875,
+      "asof": "2026-11-29",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD",
-      "ma200": 71704.30767578125,
-      "vs_ma200_pct": -17.503730495916127,
-      "momentum_12m_pct": -34.938565000920285,
+      "ma200": 71606.23330078126,
+      "vs_ma200_pct": -16.9147761636264,
+      "momentum_12m_pct": -34.51508187487773,
       "three_year_high": 124752.53125,
-      "drawdown_from_3y_high_pct": -52.58342390848282,
+      "drawdown_from_3y_high_pct": -52.31022679650037,
       "observations": 1097
     }
   },
