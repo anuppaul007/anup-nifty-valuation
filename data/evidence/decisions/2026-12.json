@@ -1,0 +1,8 @@
+{
+  "month": "2026-12",
+  "first_seen_at": "2026-12-01T03:55:53+00:00",
+  "snapshot_id": "f9ebf383f1d04c8555643d3687f198a92e00159cd32813f1dabe474c150108be",
+  "model_version": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf",
+  "equity_pct": 65.35668426569184,
+  "decision_rule": "First eligible archived publication observed this month; not necessarily the first calendar day. No retroactive entry."
+}

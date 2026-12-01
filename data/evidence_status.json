@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27T22:22:08+00:00",
+  "updated_at": "2026-12-01T03:55:53+00:00",
   "archive_started_at": "2026-09-12T08:36:13+00:00",
-  "snapshot_count": 96,
-  "decision_count": 3,
+  "snapshot_count": 97,
+  "decision_count": 4,
   "current_model": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf",
   "model_first_seen_at": "2026-09-15T11:46:42+00:00",
-  "latest_snapshot_id": "eae52fa2d7fb50d535b138fe233757350997a0ac0ddc267b6b8f99aa7ba4f675",
+  "latest_snapshot_id": "f9ebf383f1d04c8555643d3687f198a92e00159cd32813f1dabe474c150108be",
   "original_release_vintages_verified": false,
   "historical_full_model_backtest_validated": false,
   "policy": {
@@ -127,6 +127,14 @@
       "snapshot_id": "6471288c74b0af070d53716fe77c038df1a383e3fed766b1c837e98cd7a63fc5",
       "model_version": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf",
       "equity_pct": 67.20708955812161,
+      "decision_rule": "First eligible archived publication observed this month; not necessarily the first calendar day. No retroactive entry."
+    },
+    {
+      "month": "2026-12",
+      "first_seen_at": "2026-12-01T03:55:53+00:00",
+      "snapshot_id": "f9ebf383f1d04c8555643d3687f198a92e00159cd32813f1dabe474c150108be",
+      "model_version": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf",
+      "equity_pct": 65.35668426569184,
       "decision_rule": "First eligible archived publication observed this month; not necessarily the first calendar day. No retroactive entry."
     }
   ]
