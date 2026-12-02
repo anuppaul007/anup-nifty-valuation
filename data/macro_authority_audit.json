@@ -3,8 +3,8 @@
   "status": "complete",
   "model_version": "3.13-reliability-1",
   "current_snapshot": {
-    "generated_at": "2026-11-25T22:37:06+00:00",
-    "macro_score": -0.14648163607626272,
+    "generated_at": "2026-12-02T11:51:20+00:00",
+    "macro_score": 0.05958764260528006,
     "macro_context_eligible": false,
     "live_macro_adjustment_pp": 0.0,
     "shadow_macro_adjustment_pp": null,
@@ -36,7 +36,7 @@
     ]
   },
   "prospective_evidence": {
-    "archived_monthly_decisions": 3,
+    "archived_monthly_decisions": 4,
     "decisions": [
       {
         "month": "2026-09",
@@ -54,6 +54,12 @@
         "month": "2026-11",
         "first_seen_at": "2026-11-02T22:22:42+00:00",
         "equity_pct": 67.20708955812161,
+        "model_version": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf"
+      },
+      {
+        "month": "2026-12",
+        "first_seen_at": "2026-12-01T03:55:53+00:00",
+        "equity_pct": 65.35668426569184,
         "model_version": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf"
       }
     ],
