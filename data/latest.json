@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
   "model_version": "3.13-reliability-1",
-  "generated_at": "2026-12-02T11:51:20+00:00",
+  "generated_at": "2026-12-03T15:55:43+00:00",
   "macro_stale": false,
   "macro_partial": true,
   "nifty": {
-    "date": "2026-12-01",
-    "level": 25893.25,
-    "pe": 21.09,
-    "pb": 3.18,
-    "div_yield": 1.32,
+    "date": "2026-12-03",
+    "level": 25648.5,
+    "pe": 20.89,
+    "pb": 3.15,
+    "div_yield": 1.33,
     "gsec10": 7.284,
     "gsec_meta": {
       "asof": "2026-12-01",
@@ -34,10 +34,10 @@
     "us_real_10y": 2.78,
     "usd_3m_pct": 3.24753272311602,
     "fed_assets_6m_pct": 0.41258084450128685,
-    "vix": 19.26,
-    "brent_3m_pct": 0.40782118670874556,
+    "vix": 18.38,
+    "brent_3m_pct": -5.066998019248725,
     "india_reer_bis": 91.28,
-    "usd_inr_3m_pct": -0.45039123089253286,
+    "usd_inr_3m_pct": -3.009697923470056,
     "india_us_10y_spread": 2.3488000000000007,
     "us_10y": 4.93,
     "factors": {
@@ -69,20 +69,20 @@
         "status": "live"
       },
       "vix": {
-        "value": 19.26,
-        "z": 0.3608525835133716,
-        "score": -0.23603254477920152,
-        "asof": "2026-12-01",
-        "observations": 9328,
+        "value": 18.38,
+        "z": 0.16274604365057882,
+        "score": -0.10807362556712327,
+        "asof": "2026-12-02",
+        "observations": 9329,
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "status": "live"
       },
       "brent_3m_pct": {
-        "value": 0.40782118670874556,
-        "z": -0.17498615021621758,
-        "score": 0.11613110309127375,
-        "asof": "2026-12-02",
-        "observations": 754,
+        "value": -5.066998019248725,
+        "z": -0.432761949629681,
+        "score": 0.28076096773387066,
+        "asof": "2026-12-03",
+        "observations": 755,
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F",
         "status": "live"
       },
@@ -97,11 +97,11 @@
         "momentum_12m_pct": -4.966163456533057
       },
       "usd_inr_3m_pct": {
-        "value": -0.45039123089253286,
-        "z": -0.6022622169647359,
-        "score": 0.38123864931524354,
-        "asof": "2026-10-31",
-        "observations": 178,
+        "value": -3.009697923470056,
+        "z": -1.7255187355610386,
+        "score": 0.817868609455156,
+        "asof": "2026-11-30",
+        "observations": 179,
         "source_url": "https://stats.bis.org/api/v1/data/WS_XRU/M.IN.INR.E/all?startPeriod=2012-01&detail=dataonly&format=csv",
         "status": "live"
       },
@@ -144,8 +144,8 @@
       "allocation_effect": "none"
     },
     "blocks": {
-      "global_liquidity": -0.02567325931269461,
-      "india_external_carry": 0.4359508594847324,
+      "global_liquidity": 0.006316470490324954,
+      "india_external_carry": 0.6182374613790812,
       "china_industrial": -0.21651806149302932,
       "relative_em_valuation": null,
       "india_domestic": null
@@ -175,7 +175,7 @@
       "india_us_10y_spread": null,
       "us_10y": null
     },
-    "score": 0.05958764260528006,
+    "score": 0.12996101567970106,
     "active_block_weight": 0.5675,
     "block_weight_detail": {
       "global_liquidity": {
@@ -274,7 +274,7 @@
     "risk_off_adjustment_pp": 0,
     "rule": "previous completed-month close strictly below mean of latest 10 consecutive completed monthly closes"
   },
-  "confidence": 0.8218933124999999,
+  "confidence": 0.8405630625,
   "valuation_diagnostics": {
     "status": "live",
     "months": 39,
@@ -285,16 +285,16 @@
     "allocation_effect": "none",
     "purpose": "separate diagnostic cross-check on fixed-reference valuation core",
     "current": {
-      "pe": 21.09,
-      "pb": 3.18,
-      "dividend_yield": 1.32
+      "pe": 20.89,
+      "pb": 3.15,
+      "dividend_yield": 1.33
     },
     "cheapness_percentiles": {
-      "pe_cheapness": 74.35897435897436,
+      "pe_cheapness": 76.92307692307693,
       "pb_cheapness": 84.61538461538461,
       "dividend_yield_cheapness": 58.97435897435898
     },
-    "composite_cheapness": 72.64957264957265,
+    "composite_cheapness": 73.50427350427351,
     "label": "below typical valuation within current-methodology era",
     "pe_stats": {
       "median": 21.94,
@@ -333,9 +333,9 @@
       "interpretation": "Review signal: divergent ranks can reflect fundamentals or a data break; this does not prove a break."
     },
     "vs_median_pct": {
-      "pe": -3.874202370100277,
-      "pb": -9.659090909090907,
-      "dividend_yield": 1.538461538461533
+      "pe": -4.785779398359169,
+      "pb": -10.511363636363635,
+      "dividend_yield": 2.3076923076922995
     },
     "ratio_breaks": [
       {
@@ -752,9 +752,9 @@
     ],
     [
       "2026-12",
-      21.09,
-      3.18,
-      1.32
+      20.89,
+      3.15,
+      1.33
     ]
   ],
   "calibration": {
