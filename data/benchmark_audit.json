@@ -133,9 +133,9 @@
       }
     ],
     "monotone_decreasing_excess_cagr_with_comparator_equity": true,
-    "slope_pp_excess_cagr_per_1pp_comparator_equity": -0.11725143700013442,
-    "fitted_excess_cagr_at_dynamic_mean_equity_pp": 0.09774583270518955,
-    "fitted_zero_cross_equity_pct": 55.887607680812,
+    "slope_pp_excess_cagr_per_1pp_comparator_equity": -0.11725143700013439,
+    "fitted_excess_cagr_at_dynamic_mean_equity_pp": 0.09774583270518959,
+    "fitted_zero_cross_equity_pct": 55.88760768081201,
     "r_squared": 0.9814639296637042,
     "interpretation": "Across these three comparator weights, excess CAGR falls as comparator equity rises and is near zero around the dynamic strategy's own mean exposure. That is the geometry expected when most return differences are equity beta and residual timing content is small. With only three dependent portfolio constructions this is descriptive, not an independent statistical test."
   },

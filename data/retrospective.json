@@ -1,7 +1,1759 @@
 {
   "schema_version": 2,
-  "status": "unavailable",
+  "status": "complete",
   "model_version": "3.6",
   "study": "valuation-core retrospective slope-and-extreme sensitivity",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  "methodology": {
+    "start": "2021-04",
+    "end_completed_month": "2026-10",
+    "signal_rule": "month-end valuation signal applied to next completed month return",
+    "equity_benchmark": "NIFTY 50 Total Return Index",
+    "debt_benchmark": "NIFTY 10 YR BENCHMARK G-SEC total-return index",
+    "transaction_cost_sensitivity": "10 bps per 100% one-way allocation turnover; taxes excluded",
+    "drawdown_basis": "Month-end observations including initial portfolio value; intramonth drawdowns can be larger",
+    "yield_timing_limit": "Current-vintage monthly OECD yield, not proven available at signal date",
+    "important_limit": "Retrospective sensitivity only; macro and earnings overlays are excluded. Fixed reference constants were not proven frozen at the start date; grid winners are not eligible for automatic adoption."
+  },
+  "live_parameters": {
+    "curve_slope_k": 1.35,
+    "extreme_threshold_zc": 2.5
+  },
+  "comparable_months": 67,
+  "performance_months": 66,
+  "latest_completed_signal": {
+    "month": "2026-10",
+    "valuation_z": -1.149454511794299,
+    "candidate_core_equity_by_slope_pct": {
+      "0.6": 76.11893072220758,
+      "0.8": 78.22411097708012,
+      "1.0": 80.58072264715668,
+      "1.15": 82.41102360219958,
+      "1.35": 84.82100431392753,
+      "1.5": 86.54613729417959
+    },
+    "candidate_core_equity_by_extreme_pct": {
+      "2.5": 84.82100431392753,
+      "3.0": 83.66996140313341,
+      "3.5": 83.09888859199643,
+      "4.0": 82.81189278731897
+    }
+  },
+  "candidate_curve_slopes": [
+    0.6,
+    0.8,
+    1.0,
+    1.15,
+    1.35,
+    1.5
+  ],
+  "candidate_extreme_thresholds": [
+    2.5,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "candidates": {
+    "0.6": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.457199084606203,
+        "annual_vol_pct": 8.55090304958382,
+        "max_drawdown_pct": -9.184665013132587,
+        "sortino_0": 1.4916679543357438,
+        "calmar": 0.8119184612551044,
+        "ending_wealth_from_100": 148.52355635996477,
+        "worst_month_pct": -7.404350026520218,
+        "annual_turnover_x": 0.7605695796088298,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.368962263374956,
+        "annual_vol_pct": 8.544580030671769,
+        "max_drawdown_pct": -9.19257840279113,
+        "sortino_0": 1.4717799369622255,
+        "calmar": 0.8016208228517833,
+        "ending_wealth_from_100": 147.85402640447455,
+        "worst_month_pct": -7.404539806880939,
+        "annual_turnover_x": 0.821427608718261,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.19100072715764,
+      "min_equity_pct": 1.0246031700398426,
+      "max_equity_pct": 79.93091359537799
+    },
+    "0.8": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.510345181963629,
+        "annual_vol_pct": 8.659185374941629,
+        "max_drawdown_pct": -9.299854631973492,
+        "sortino_0": 1.484449276902846,
+        "calmar": 0.8075766212670233,
+        "ending_wealth_from_100": 148.9280178578892,
+        "worst_month_pct": -7.49669494048719,
+        "annual_turnover_x": 0.8217496277591242,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.415615369665929,
+        "annual_vol_pct": 8.652510024457296,
+        "max_drawdown_pct": -9.308458518676076,
+        "sortino_0": 1.4633483567679877,
+        "calmar": 0.796653425998254,
+        "ending_wealth_from_100": 148.20771597352717,
+        "worst_month_pct": -7.496873664575421,
+        "annual_turnover_x": 0.8814602445699795,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.6007056805814,
+      "min_equity_pct": 0.8086514461084614,
+      "max_equity_pct": 82.05361964976208
+    },
+    "1.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.5721884354178925,
+        "annual_vol_pct": 8.787450445993029,
+        "max_drawdown_pct": -9.43841928892235,
+        "sortino_0": 1.4756268458633188,
+        "calmar": 0.8022729446132141,
+        "ending_wealth_from_100": 149.39980193465107,
+        "worst_month_pct": -7.607739779717658,
+        "annual_turnover_x": 0.8924397813225734,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.4699559923733005,
+        "annual_vol_pct": 8.780423467487543,
+        "max_drawdown_pct": -9.447845858254677,
+        "sortino_0": 1.4531761469856141,
+        "calmar": 0.7906517638459062,
+        "ending_wealth_from_100": 148.6205590848408,
+        "worst_month_pct": -7.607905167570317,
+        "annual_turnover_x": 0.9507537833265061,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.08704505407837,
+      "min_equity_pct": 0.6112026217902244,
+      "max_equity_pct": 84.37063403221413
+    },
+    "1.15": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.622212536134532,
+        "annual_vol_pct": 8.892957698418863,
+        "max_drawdown_pct": -9.554489106850571,
+        "sortino_0": 1.468155944649877,
+        "calmar": 0.7977624392987588,
+        "ending_wealth_from_100": 149.7823151237459,
+        "worst_month_pct": -7.7007174557519775,
+        "annual_turnover_x": 0.9493130405615253,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.513945044769188,
+        "annual_vol_pct": 8.885695560941317,
+        "max_drawdown_pct": -9.56459773719327,
+        "sortino_0": 1.4446599825457467,
+        "calmar": 0.7855996928705289,
+        "ending_wealth_from_100": 148.95544670233383,
+        "worst_month_pct": -7.700871657502317,
+        "annual_turnover_x": 1.0064353522048883,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.48821176474765,
+      "min_equity_pct": 0.48449697090991234,
+      "max_equity_pct": 86.12491657030802
+    },
+    "1.35": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.691336315296016,
+        "annual_vol_pct": 9.041185657653218,
+        "max_drawdown_pct": -9.721365984862562,
+        "sortino_0": 1.4573552973098223,
+        "calmar": 0.791178557341883,
+        "ending_wealth_from_100": 150.31219376836623,
+        "worst_month_pct": -7.834316602861041,
+        "annual_turnover_x": 1.0275136543647028,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.574772087236514,
+        "annual_vol_pct": 9.03367738975427,
+        "max_drawdown_pct": -9.732443154996906,
+        "sortino_0": 1.4324813150220121,
+        "calmar": 0.7783011898042699,
+        "ending_wealth_from_100": 149.4195384357419,
+        "worst_month_pct": -7.834454728590378,
+        "annual_turnover_x": 1.0829002137428128,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.05396474042674,
+      "min_equity_pct": 0.3472141825185254,
+      "max_equity_pct": 88.37078176311843
+    },
+    "1.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.743649767720018,
+        "annual_vol_pct": 9.155078423769407,
+        "max_drawdown_pct": -9.853090600319836,
+        "sortino_0": 1.4488345067202097,
+        "calmar": 0.7859107443372798,
+        "ending_wealth_from_100": 150.7142290865736,
+        "worst_month_pct": -7.939696559766671,
+        "annual_turnover_x": 1.0864048666124904,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.620838401244301,
+        "annual_vol_pct": 9.147449411868122,
+        "max_drawdown_pct": -9.864921516572478,
+        "sortino_0": 1.4229678919726747,
+        "calmar": 0.7725189083807457,
+        "ending_wealth_from_100": 149.771797001778,
+        "worst_month_pct": -7.939822027761057,
+        "annual_turnover_x": 1.1404109744526048,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.49066542629972,
+      "min_equity_pct": 0.2666422795480122,
+      "max_equity_pct": 89.93083559093866
+    }
+  },
+  "endpoint_candidates": {
+    "2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.691336315296016,
+        "annual_vol_pct": 9.041185657653218,
+        "max_drawdown_pct": -9.721365984862562,
+        "sortino_0": 1.4573552973098223,
+        "calmar": 0.791178557341883,
+        "ending_wealth_from_100": 150.31219376836623,
+        "worst_month_pct": -7.834316602861041,
+        "annual_turnover_x": 1.0275136543647028,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.574772087236514,
+        "annual_vol_pct": 9.03367738975427,
+        "max_drawdown_pct": -9.732443154996906,
+        "sortino_0": 1.4324813150220121,
+        "calmar": 0.7783011898042699,
+        "ending_wealth_from_100": 149.4195384357419,
+        "worst_month_pct": -7.834454728590378,
+        "annual_turnover_x": 1.0829002137428128,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.05396474042674,
+      "min_equity_pct": 0.3472141825185254,
+      "max_equity_pct": 88.37078176311843
+    },
+    "3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.682966260495494,
+        "annual_vol_pct": 8.983016854257167,
+        "max_drawdown_pct": -9.668623985750358,
+        "sortino_0": 1.464399995811008,
+        "calmar": 0.7946287157116327,
+        "ending_wealth_from_100": 150.24795037230663,
+        "worst_month_pct": -7.791895900152893,
+        "annual_turnover_x": 0.9935481691380864,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.570000135345256,
+        "annual_vol_pct": 8.975764725669787,
+        "max_drawdown_pct": -9.679385081417413,
+        "sortino_0": 1.4401305070195543,
+        "calmar": 0.7820744883761493,
+        "ending_wealth_from_100": 149.38308719162862,
+        "worst_month_pct": -7.7920396147064475,
+        "annual_turnover_x": 1.0495396490903608,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.88690091212857,
+      "min_equity_pct": 1.9885363741800377,
+      "max_equity_pct": 87.10239743014844
+    },
+    "3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.678776417318889,
+        "annual_vol_pct": 8.954423491786354,
+        "max_drawdown_pct": -9.642452734690277,
+        "sortino_0": 1.4678935538588243,
+        "calmar": 0.7963509522523511,
+        "ending_wealth_from_100": 150.21580014979935,
+        "worst_month_pct": -7.770849499780873,
+        "annual_turnover_x": 0.9766966990946169,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.5675959431116935,
+        "annual_vol_pct": 8.94729798447869,
+        "max_drawdown_pct": -9.653056836147023,
+        "sortino_0": 1.443927682936536,
+        "calmar": 0.7839584984907504,
+        "ending_wealth_from_100": 149.36472517818328,
+        "worst_month_pct": -7.77099597174794,
+        "annual_turnover_x": 1.032982390725213,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.80401467985098,
+      "min_equity_pct": 2.802853954509839,
+      "max_equity_pct": 86.47310741859577
+    },
+    "4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.676661485088632,
+        "annual_vol_pct": 8.940121154809063,
+        "max_drawdown_pct": -9.629299202512676,
+        "sortino_0": 1.4696487455786507,
+        "calmar": 0.7972191250517461,
+        "ending_wealth_from_100": 150.19957362730563,
+        "worst_month_pct": -7.760272514688015,
+        "annual_turnover_x": 0.9682278994760619,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.566378525868656,
+        "annual_vol_pct": 8.933059163278207,
+        "max_drawdown_pct": -9.63982436092915,
+        "sortino_0": 1.4458363944554617,
+        "calmar": 0.7849083388423228,
+        "ending_wealth_from_100": 149.35542786072028,
+        "worst_month_pct": -7.760420368549603,
+        "annual_turnover_x": 1.024659967486443,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.762359744674114,
+      "min_equity_pct": 3.21209376539222,
+      "max_equity_pct": 86.15685423735697
+    }
+  },
+  "grid_candidates": {
+    "k=0.60|zc=2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.457199084606203,
+        "annual_vol_pct": 8.55090304958382,
+        "max_drawdown_pct": -9.184665013132587,
+        "sortino_0": 1.4916679543357438,
+        "calmar": 0.8119184612551044,
+        "ending_wealth_from_100": 148.52355635996477,
+        "worst_month_pct": -7.404350026520218,
+        "annual_turnover_x": 0.7605695796088298,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.368962263374956,
+        "annual_vol_pct": 8.544580030671769,
+        "max_drawdown_pct": -9.19257840279113,
+        "sortino_0": 1.4717799369622255,
+        "calmar": 0.8016208228517833,
+        "ending_wealth_from_100": 147.85402640447455,
+        "worst_month_pct": -7.404539806880939,
+        "annual_turnover_x": 0.821427608718261,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.19100072715764,
+      "min_equity_pct": 1.0246031700398426,
+      "max_equity_pct": 79.93091359537799
+    },
+    "k=0.80|zc=2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.510345181963629,
+        "annual_vol_pct": 8.659185374941629,
+        "max_drawdown_pct": -9.299854631973492,
+        "sortino_0": 1.484449276902846,
+        "calmar": 0.8075766212670233,
+        "ending_wealth_from_100": 148.9280178578892,
+        "worst_month_pct": -7.49669494048719,
+        "annual_turnover_x": 0.8217496277591242,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.415615369665929,
+        "annual_vol_pct": 8.652510024457296,
+        "max_drawdown_pct": -9.308458518676076,
+        "sortino_0": 1.4633483567679877,
+        "calmar": 0.796653425998254,
+        "ending_wealth_from_100": 148.20771597352717,
+        "worst_month_pct": -7.496873664575421,
+        "annual_turnover_x": 0.8814602445699795,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.6007056805814,
+      "min_equity_pct": 0.8086514461084614,
+      "max_equity_pct": 82.05361964976208
+    },
+    "k=1.00|zc=2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.5721884354178925,
+        "annual_vol_pct": 8.787450445993029,
+        "max_drawdown_pct": -9.43841928892235,
+        "sortino_0": 1.4756268458633188,
+        "calmar": 0.8022729446132141,
+        "ending_wealth_from_100": 149.39980193465107,
+        "worst_month_pct": -7.607739779717658,
+        "annual_turnover_x": 0.8924397813225734,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.4699559923733005,
+        "annual_vol_pct": 8.780423467487543,
+        "max_drawdown_pct": -9.447845858254677,
+        "sortino_0": 1.4531761469856141,
+        "calmar": 0.7906517638459062,
+        "ending_wealth_from_100": 148.6205590848408,
+        "worst_month_pct": -7.607905167570317,
+        "annual_turnover_x": 0.9507537833265061,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.08704505407837,
+      "min_equity_pct": 0.6112026217902244,
+      "max_equity_pct": 84.37063403221413
+    },
+    "k=1.15|zc=2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.622212536134532,
+        "annual_vol_pct": 8.892957698418863,
+        "max_drawdown_pct": -9.554489106850571,
+        "sortino_0": 1.468155944649877,
+        "calmar": 0.7977624392987588,
+        "ending_wealth_from_100": 149.7823151237459,
+        "worst_month_pct": -7.7007174557519775,
+        "annual_turnover_x": 0.9493130405615253,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.513945044769188,
+        "annual_vol_pct": 8.885695560941317,
+        "max_drawdown_pct": -9.56459773719327,
+        "sortino_0": 1.4446599825457467,
+        "calmar": 0.7855996928705289,
+        "ending_wealth_from_100": 148.95544670233383,
+        "worst_month_pct": -7.700871657502317,
+        "annual_turnover_x": 1.0064353522048883,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.48821176474765,
+      "min_equity_pct": 0.48449697090991234,
+      "max_equity_pct": 86.12491657030802
+    },
+    "k=1.35|zc=2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.691336315296016,
+        "annual_vol_pct": 9.041185657653218,
+        "max_drawdown_pct": -9.721365984862562,
+        "sortino_0": 1.4573552973098223,
+        "calmar": 0.791178557341883,
+        "ending_wealth_from_100": 150.31219376836623,
+        "worst_month_pct": -7.834316602861041,
+        "annual_turnover_x": 1.0275136543647028,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.574772087236514,
+        "annual_vol_pct": 9.03367738975427,
+        "max_drawdown_pct": -9.732443154996906,
+        "sortino_0": 1.4324813150220121,
+        "calmar": 0.7783011898042699,
+        "ending_wealth_from_100": 149.4195384357419,
+        "worst_month_pct": -7.834454728590378,
+        "annual_turnover_x": 1.0829002137428128,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.05396474042674,
+      "min_equity_pct": 0.3472141825185254,
+      "max_equity_pct": 88.37078176311843
+    },
+    "k=1.50|zc=2.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.743649767720018,
+        "annual_vol_pct": 9.155078423769407,
+        "max_drawdown_pct": -9.853090600319836,
+        "sortino_0": 1.4488345067202097,
+        "calmar": 0.7859107443372798,
+        "ending_wealth_from_100": 150.7142290865736,
+        "worst_month_pct": -7.939696559766671,
+        "annual_turnover_x": 1.0864048666124904,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.620838401244301,
+        "annual_vol_pct": 9.147449411868122,
+        "max_drawdown_pct": -9.864921516572478,
+        "sortino_0": 1.4229678919726747,
+        "calmar": 0.7725189083807457,
+        "ending_wealth_from_100": 149.771797001778,
+        "worst_month_pct": -7.939822027761057,
+        "annual_turnover_x": 1.1404109744526048,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.49066542629972,
+      "min_equity_pct": 0.2666422795480122,
+      "max_equity_pct": 89.93083559093866
+    },
+    "k=0.60|zc=3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.452843913635809,
+        "annual_vol_pct": 8.422314025488593,
+        "max_drawdown_pct": -9.064379893158293,
+        "sortino_0": 1.5112858735532562,
+        "calmar": 0.8222122198630648,
+        "ending_wealth_from_100": 148.49045177724963,
+        "worst_month_pct": -7.307676626925436,
+        "annual_turnover_x": 0.6744051487574081,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.373736630180638,
+        "annual_vol_pct": 8.416707124042048,
+        "max_drawdown_pct": -9.071554116051006,
+        "sortino_0": 1.4931748563824814,
+        "calmar": 0.8128416074963069,
+        "ending_wealth_from_100": 147.89019039303693,
+        "worst_month_pct": -7.30787846290607,
+        "annual_turnover_x": 0.7364402142389997,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 52.82949433921688,
+      "min_equity_pct": 6.572993884991125,
+      "max_equity_pct": 76.54005994575498
+    },
+    "k=0.80|zc=3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.502780473663884,
+        "annual_vol_pct": 8.54902716142326,
+        "max_drawdown_pct": -9.198166163715705,
+        "sortino_0": 1.5001729630124967,
+        "calmar": 0.8156822066620559,
+        "ending_wealth_from_100": 148.87039268079428,
+        "worst_month_pct": -7.414951388267255,
+        "annual_turnover_x": 0.7507182337817381,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.415585344419107,
+        "annual_vol_pct": 8.542933236381835,
+        "max_drawdown_pct": -9.206148375613143,
+        "sortino_0": 1.4804926191562666,
+        "calmar": 0.8055035658628755,
+        "ending_wealth_from_100": 148.20748812176282,
+        "worst_month_pct": -7.415140439270262,
+        "annual_turnover_x": 0.8113824573566988,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.28946350272796,
+      "min_equity_pct": 5.060713073369229,
+      "max_equity_pct": 79.28292988145354
+    },
+    "k=1.00|zc=3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.563118157720794,
+        "annual_vol_pct": 8.697081959381322,
+        "max_drawdown_pct": -9.355851876536981,
+        "sortino_0": 1.4877114479369868,
+        "calmar": 0.8083837001190578,
+        "ending_wealth_from_100": 149.3305310237144,
+        "worst_month_pct": -7.541352796872007,
+        "annual_turnover_x": 0.8363735588007039,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.466835295117269,
+        "annual_vol_pct": 8.690503568320823,
+        "max_drawdown_pct": -9.364776865387292,
+        "sortino_0": 1.4663403029652529,
+        "calmar": 0.7973318961517476,
+        "ending_wealth_from_100": 148.5968247112778,
+        "worst_month_pct": -7.5415266959627525,
+        "annual_turnover_x": 0.8954771397183534,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.83028243294188,
+      "min_equity_pct": 3.7139815003724492,
+      "max_equity_pct": 82.21134927575466
+    },
+    "k=1.15|zc=3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.61303859185769,
+        "annual_vol_pct": 8.817101236857411,
+        "max_drawdown_pct": -9.485524501541654,
+        "sortino_0": 1.4778513609839412,
+        "calmar": 0.8025954274453001,
+        "ending_wealth_from_100": 149.7121059090986,
+        "worst_month_pct": -7.6452590037301125,
+        "annual_turnover_x": 0.9035206877181069,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.509626819306514,
+        "annual_vol_pct": 8.810197698623929,
+        "max_drawdown_pct": -9.495216469520972,
+        "sortino_0": 1.4552087472101094,
+        "calmar": 0.790885267693678,
+        "ending_wealth_from_100": 148.92254485015886,
+        "worst_month_pct": -7.6454203987119,
+        "annual_turnover_x": 0.9613605793784322,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.27171228777246,
+      "min_equity_pct": 2.872994009343325,
+      "max_equity_pct": 84.38234604262614
+    },
+    "k=1.35|zc=3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.682966260495494,
+        "annual_vol_pct": 8.983016854257167,
+        "max_drawdown_pct": -9.668623985750358,
+        "sortino_0": 1.464399995811008,
+        "calmar": 0.7946287157116327,
+        "ending_wealth_from_100": 150.24795037230663,
+        "worst_month_pct": -7.791895900152893,
+        "annual_turnover_x": 0.9935481691380864,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.570000135345256,
+        "annual_vol_pct": 8.975764725669787,
+        "max_drawdown_pct": -9.679385081417413,
+        "sortino_0": 1.4401305070195543,
+        "calmar": 0.7820744883761493,
+        "ending_wealth_from_100": 149.38308719162862,
+        "worst_month_pct": -7.7920396147064475,
+        "annual_turnover_x": 1.0495396490903608,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.88690091212857,
+      "min_equity_pct": 1.9885363741800377,
+      "max_equity_pct": 87.10239743014844
+    },
+    "k=1.50|zc=3.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.736276547287169,
+        "annual_vol_pct": 9.108431090046043,
+        "max_drawdown_pct": -9.810760801061491,
+        "sortino_0": 1.4542868980552284,
+        "calmar": 0.7885501139167647,
+        "ending_wealth_from_100": 150.65751177839346,
+        "worst_month_pct": -7.90564665855826,
+        "annual_turnover_x": 1.0597666033742592,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.6162850981354335,
+        "annual_vol_pct": 9.100996072583312,
+        "max_drawdown_pct": -9.822339722132678,
+        "sortino_0": 1.4288778948046954,
+        "calmar": 0.7754043653136593,
+        "ending_wealth_from_100": 149.73694870325232,
+        "worst_month_pct": -7.905776664301856,
+        "annual_turnover_x": 1.1142892183793356,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.35603625123454,
+      "min_equity_pct": 1.4860866279605907,
+      "max_equity_pct": 88.9517456195262
+    },
+    "k=0.60|zc=3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.449597667782792,
+        "annual_vol_pct": 8.341476617048151,
+        "max_drawdown_pct": -8.985462415828028,
+        "sortino_0": 1.5240808222642428,
+        "calmar": 0.829072263956078,
+        "ending_wealth_from_100": 148.4657802979396,
+        "worst_month_pct": -7.24427531878221,
+        "annual_turnover_x": 0.61789593676843,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.376482131240514,
+        "annual_vol_pct": 8.33633225343914,
+        "max_drawdown_pct": -8.992150499296825,
+        "sortino_0": 1.5071710623741041,
+        "calmar": 0.8203245855168178,
+        "ending_wealth_from_100": 147.91098978273683,
+        "worst_month_pct": -7.244484942700602,
+        "annual_turnover_x": 0.6806648134179298,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 52.59240763290835,
+      "min_equity_pct": 10.211794536381811,
+      "max_equity_pct": 74.31623666024456
+    },
+    "k=0.80|zc=3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.497876113123292,
+        "annual_vol_pct": 8.48305099252316,
+        "max_drawdown_pct": -9.135390854247117,
+        "sortino_0": 1.509839652286947,
+        "calmar": 0.8207504454653376,
+        "ending_wealth_from_100": 148.8330428071396,
+        "worst_month_pct": -7.364505006710383,
+        "annual_turnover_x": 0.7068826442362912,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.4153241143938065,
+        "annual_vol_pct": 8.477313505727803,
+        "max_drawdown_pct": -9.142988512850147,
+        "sortino_0": 1.4910561642813347,
+        "calmar": 0.8110394215164801,
+        "ending_wealth_from_100": 148.20550574475072,
+        "worst_month_pct": -7.364700353123366,
+        "annual_turnover_x": 0.7681970739336115,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.097386681569745,
+      "min_equity_pct": 7.684786990233196,
+      "max_equity_pct": 77.57305467500599
+    },
+    "k=1.00|zc=3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.5577820196013334,
+        "annual_vol_pct": 8.646236788446316,
+        "max_drawdown_pct": -9.308439477019114,
+        "sortino_0": 1.4946335413969725,
+        "calmar": 0.811927932524045,
+        "ending_wealth_from_100": 149.28979050995866,
+        "worst_month_pct": -7.503241405320541,
+        "annual_turnover_x": 0.8041871019419745,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.464916216226358,
+        "annual_vol_pct": 8.63991397375709,
+        "max_drawdown_pct": -9.317075983356615,
+        "sortino_0": 1.4738947708755514,
+        "calmar": 0.8012080431200918,
+        "ending_wealth_from_100": 148.5822307517425,
+        "worst_month_pct": -7.503420144325701,
+        "annual_turnover_x": 0.863727767900605,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.68288033134816,
+      "min_equity_pct": 5.49522257611479,
+      "max_equity_pct": 80.97174862970819
+    },
+    "k=1.15|zc=3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.608001297666878,
+        "annual_vol_pct": 8.776685419919566,
+        "max_drawdown_pct": -9.448233266546247,
+        "sortino_0": 1.4830860436559636,
+        "calmar": 0.8052300449233027,
+        "ending_wealth_from_100": 149.67356639013084,
+        "worst_month_pct": -7.615277249826037,
+        "annual_turnover_x": 0.8787645864641718,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.507215589185479,
+        "annual_vol_pct": 8.769974666738936,
+        "max_drawdown_pct": -9.45769963632812,
+        "sortino_0": 1.460912456372846,
+        "calmar": 0.7937676050050684,
+        "ending_wealth_from_100": 148.9041755534755,
+        "worst_month_pct": -7.615442503944725,
+        "annual_turnover_x": 0.9369814882818255,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.15466909954081,
+      "min_equity_pct": 4.164254904593036,
+      "max_equity_pct": 83.44028367310942
+    },
+    "k=1.35|zc=3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.678776417318889,
+        "annual_vol_pct": 8.954423491786354,
+        "max_drawdown_pct": -9.642452734690277,
+        "sortino_0": 1.4678935538588243,
+        "calmar": 0.7963509522523511,
+        "ending_wealth_from_100": 150.21580014979935,
+        "worst_month_pct": -7.770849499780873,
+        "annual_turnover_x": 0.9766966990946169,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.5675959431116935,
+        "annual_vol_pct": 8.94729798447869,
+        "max_drawdown_pct": -9.653056836147023,
+        "sortino_0": 1.443927682936536,
+        "calmar": 0.7839584984907504,
+        "ending_wealth_from_100": 149.36472517818328,
+        "worst_month_pct": -7.77099597174794,
+        "annual_turnover_x": 1.032982390725213,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.80401467985098,
+      "min_equity_pct": 2.802853954509839,
+      "max_equity_pct": 86.47310741859577
+    },
+    "k=1.50|zc=3.5": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.732837089062206,
+        "annual_vol_pct": 9.086941624428361,
+        "max_drawdown_pct": -9.79113044747737,
+        "sortino_0": 1.456814980294583,
+        "calmar": 0.7897798043385815,
+        "ending_wealth_from_100": 150.6310602749532,
+        "worst_month_pct": -7.889858033236045,
+        "annual_turnover_x": 1.0474146862591796,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.614153502615673,
+        "annual_vol_pct": 9.07959632906241,
+        "max_drawdown_pct": -9.80259241581275,
+        "sortino_0": 1.4316202190417238,
+        "calmar": 0.7767489639101117,
+        "ending_wealth_from_100": 149.72063700736132,
+        "worst_month_pct": -7.889990134047242,
+        "annual_turnover_x": 1.1021732760117107,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.29360994375329,
+      "min_equity_pct": 2.0515317316198374,
+      "max_equity_pct": 88.49775062492253
+    },
+    "k=0.60|zc=4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.447213794514385,
+        "annual_vol_pct": 8.288134161977176,
+        "max_drawdown_pct": -8.931780208161644,
+        "sortino_0": 1.5327418106628297,
+        "calmar": 0.8337882953847545,
+        "ending_wealth_from_100": 148.4476649889794,
+        "worst_month_pct": -7.20115894285947,
+        "annual_turnover_x": 0.5794665652212295,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.378174915748015,
+        "annual_vol_pct": 8.283300797527918,
+        "max_drawdown_pct": -8.93813706873685,
+        "sortino_0": 1.5166655195728025,
+        "calmar": 0.825471220569535,
+        "ending_wealth_from_100": 147.9238151863703,
+        "worst_month_pct": -7.201373809265366,
+        "annual_turnover_x": 0.6427170750399336,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 52.43117563541718,
+      "min_equity_pct": 12.686379073957053,
+      "max_equity_pct": 72.80391453989954
+    },
+    "k=0.80|zc=4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.494666347439716,
+        "annual_vol_pct": 8.441944788539555,
+        "max_drawdown_pct": -9.095494687843031,
+        "sortino_0": 1.5159640645775736,
+        "calmar": 0.8239976608921591,
+        "ending_wealth_from_100": 148.80860251914683,
+        "worst_month_pct": -7.332450834832076,
+        "annual_turnover_x": 0.6790290405027406,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.415065788396635,
+        "annual_vol_pct": 8.436432078514008,
+        "max_drawdown_pct": -9.102847640266798,
+        "sortino_0": 1.4977594024715621,
+        "calmar": 0.8145874875018017,
+        "ending_wealth_from_100": 148.2035454266569,
+        "worst_month_pct": -7.332650150574638,
+        "annual_turnover_x": 0.7407453997462364,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 52.97533900938332,
+      "min_equity_pct": 9.352151700181928,
+      "max_equity_pct": 76.48658163043027
+    },
+    "k=1.00|zc=4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.554605411519777,
+        "annual_vol_pct": 8.616744426693144,
+        "max_drawdown_pct": -9.28060018259581,
+        "sortino_0": 1.4986910153069124,
+        "calmar": 0.8140212123012428,
+        "ending_wealth_from_100": 149.26554196201687,
+        "worst_month_pct": -7.480866735796441,
+        "annual_turnover_x": 0.7852908794203387,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.463741315922268,
+        "annual_vol_pct": 8.61057177766432,
+        "max_drawdown_pct": -9.289067142748998,
+        "sortino_0": 1.4783266239401058,
+        "calmar": 0.8034974019698448,
+        "ending_wealth_from_100": 148.57329660271617,
+        "worst_month_pct": -7.481048300523696,
+        "annual_turnover_x": 0.8451283843968551,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 53.596342601392465,
+      "min_equity_pct": 6.540964512844198,
+      "max_equity_pct": 80.24399627882136
+    },
+    "k=1.15|zc=4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.605205646607072,
+        "annual_vol_pct": 8.754622105557946,
+        "max_drawdown_pct": -9.427706805932445,
+        "sortino_0": 1.4859645701779451,
+        "calmar": 0.8066866952015783,
+        "ending_wealth_from_100": 149.65218082118247,
+        "worst_month_pct": -7.5987760806737805,
+        "annual_turnover_x": 0.8651394791522834,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.505865547516732,
+        "annual_vol_pct": 8.74801711802888,
+        "max_drawdown_pct": -9.437048909448443,
+        "sortino_0": 1.4640514463328833,
+        "calmar": 0.7953615181544524,
+        "ending_wealth_from_100": 148.89389144013836,
+        "worst_month_pct": -7.598943449874563,
+        "annual_turnover_x": 0.9235606006748135,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.09025160571074,
+      "min_equity_pct": 4.874930955113117,
+      "max_equity_pct": 82.92179731100033
+    },
+    "k=1.35|zc=4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.676661485088632,
+        "annual_vol_pct": 8.940121154809063,
+        "max_drawdown_pct": -9.629299202512676,
+        "sortino_0": 1.4696487455786507,
+        "calmar": 0.7972191250517461,
+        "ending_wealth_from_100": 150.19957362730563,
+        "worst_month_pct": -7.760272514688015,
+        "annual_turnover_x": 0.9682278994760619,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.566378525868656,
+        "annual_vol_pct": 8.933059163278207,
+        "max_drawdown_pct": -9.63982436092915,
+        "sortino_0": 1.4458363944554617,
+        "calmar": 0.7849083388423228,
+        "ending_wealth_from_100": 149.35542786072028,
+        "worst_month_pct": -7.760420368549603,
+        "annual_turnover_x": 1.024659967486443,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 54.762359744674114,
+      "min_equity_pct": 3.21209376539222,
+      "max_equity_pct": 86.15685423735697
+    },
+    "k=1.50|zc=4.0": {
+      "gross": {
+        "months": 66,
+        "cagr_pct": 7.731221982196579,
+        "annual_vol_pct": 9.076909402684166,
+        "max_drawdown_pct": -9.781937423504584,
+        "sortino_0": 1.4579987565326196,
+        "calmar": 0.7903569249604449,
+        "ending_wealth_from_100": 150.61864044243208,
+        "worst_month_pct": -7.88246453918247,
+        "annual_turnover_x": 1.0416305331820832,
+        "costed_10bp_turnover": false
+      },
+      "net_10bp_turnover": {
+        "months": 66,
+        "cagr_pct": 7.613150905082078,
+        "annual_vol_pct": 9.069606070779948,
+        "max_drawdown_pct": -9.793344602384135,
+        "sortino_0": 1.4329047699914832,
+        "calmar": 0.7773800692389298,
+        "ending_wealth_from_100": 149.71296529184417,
+        "worst_month_pct": -7.882597619100129,
+        "annual_turnover_x": 1.096498856958795,
+        "costed_10bp_turnover": true
+      },
+      "average_equity_pct": 55.264376965977824,
+      "min_equity_pct": 2.3163182425547943,
+      "max_equity_pct": 88.285153946969
+    }
+  },
+  "baselines": {
+    "60_40": {
+      "months": 66,
+      "cagr_pct": 7.930622759752071,
+      "annual_vol_pct": 8.80551624918277,
+      "max_drawdown_pct": -9.449510121289052,
+      "sortino_0": 1.5284063028526258,
+      "calmar": 0.8392628462172829,
+      "ending_wealth_from_100": 152.1583381108546,
+      "worst_month_pct": -7.501133646277328,
+      "annual_turnover_x": null,
+      "costed_10bp_turnover": false
+    },
+    "70_30": {
+      "months": 66,
+      "cagr_pct": 8.453507936058768,
+      "annual_vol_pct": 9.970565819427705,
+      "max_drawdown_pct": -10.769194350418964,
+      "sortino_0": 1.4266428307931804,
+      "calmar": 0.7849712486366163,
+      "ending_wealth_from_100": 156.25712206661183,
+      "worst_month_pct": -8.451249042994068,
+      "annual_turnover_x": null,
+      "costed_10bp_turnover": false
+    },
+    "100_equity": {
+      "months": 66,
+      "cagr_pct": 9.937913357262884,
+      "annual_vol_pct": 13.538373894696178,
+      "max_drawdown_pct": -14.675218557186653,
+      "sortino_0": 1.2150232121936917,
+      "calmar": 0.6771901432702107,
+      "ending_wealth_from_100": 168.38802121749268,
+      "worst_month_pct": -11.30159523314429,
+      "annual_turnover_x": null,
+      "costed_10bp_turnover": false
+    }
+  },
+  "best_grid_net_cagr": "k=1.50|zc=2.5",
+  "best_grid_net_calmar": "k=0.60|zc=4.0",
+  "records": [
+    {
+      "month": "2021-04",
+      "pe": 32.21,
+      "pb": 4.19,
+      "dividend_yield": 1.0,
+      "gsec10": 6.2801,
+      "valuation_z": 2.428260636625675,
+      "equity_tri": 20811.13,
+      "debt_tri": 2045.84
+    },
+    {
+      "month": "2021-05",
+      "pe": 29.22,
+      "pb": 4.39,
+      "dividend_yield": 1.06,
+      "gsec10": 6.225375,
+      "valuation_z": 1.722424516445644,
+      "equity_tri": 22203.59,
+      "debt_tri": 2057.91
+    },
+    {
+      "month": "2021-06",
+      "pe": 28.33,
+      "pb": 4.24,
+      "dividend_yield": 1.26,
+      "gsec10": 6.267675,
+      "valuation_z": 1.357932806858076,
+      "equity_tri": 22455.7,
+      "debt_tri": 2063.75
+    },
+    {
+      "month": "2021-07",
+      "pe": 27.01,
+      "pb": 4.12,
+      "dividend_yield": 1.18,
+      "gsec10": 6.20842,
+      "valuation_z": 1.0059688134794122,
+      "equity_tri": 22554.26,
+      "debt_tri": 2041.08
+    },
+    {
+      "month": "2021-08",
+      "pe": 26.25,
+      "pb": 4.33,
+      "dividend_yield": 1.05,
+      "gsec10": 6.280325,
+      "valuation_z": 0.9713883656026514,
+      "equity_tri": 24525.71,
+      "debt_tri": 2049.98
+    },
+    {
+      "month": "2021-09",
+      "pe": 26.98,
+      "pb": 4.41,
+      "dividend_yield": 1.17,
+      "gsec10": 6.1883,
+      "valuation_z": 1.0761301232591467,
+      "equity_tri": 25234.57,
+      "debt_tri": 2060.18
+    },
+    {
+      "month": "2021-10",
+      "pe": 25.71,
+      "pb": 4.43,
+      "dividend_yield": 1.13,
+      "gsec10": 6.35978,
+      "valuation_z": 0.8403706697555003,
+      "equity_tri": 25340.83,
+      "debt_tri": 2045.6
+    },
+    {
+      "month": "2021-11",
+      "pe": 23.43,
+      "pb": 4.25,
+      "dividend_yield": 1.19,
+      "gsec10": 6.354375,
+      "valuation_z": 0.10596663549776938,
+      "equity_tri": 24368.53,
+      "debt_tri": 2065.15
+    },
+    {
+      "month": "2021-12",
+      "pe": 24.11,
+      "pb": 4.37,
+      "dividend_yield": 1.19,
+      "gsec10": 6.44032,
+      "valuation_z": 0.37359935616300904,
+      "equity_tri": 24908.71,
+      "debt_tri": 2057.66
+    },
+    {
+      "month": "2022-01",
+      "pe": 23.42,
+      "pb": 4.37,
+      "dividend_yield": 1.2,
+      "gsec10": 6.643025,
+      "valuation_z": 0.2553981556894272,
+      "equity_tri": 24894.62,
+      "debt_tri": 2034.92
+    },
+    {
+      "month": "2022-02",
+      "pe": 21.59,
+      "pb": 4.23,
+      "dividend_yield": 1.26,
+      "gsec10": 6.750475,
+      "valuation_z": -0.3309313745432929,
+      "equity_tri": 24153.01,
+      "debt_tri": 2033.57
+    },
+    {
+      "month": "2022-03",
+      "pe": 22.92,
+      "pb": 4.46,
+      "dividend_yield": 1.13,
+      "gsec10": 6.819825,
+      "valuation_z": 0.24502607926044132,
+      "equity_tri": 25118.14,
+      "debt_tri": 2036.93
+    },
+    {
+      "month": "2022-04",
+      "pe": 22.01,
+      "pb": 4.37,
+      "dividend_yield": 1.16,
+      "gsec10": 7.1058,
+      "valuation_z": 0.05179130055827306,
+      "equity_tri": 24606.78,
+      "debt_tri": 2003.49
+    },
+    {
+      "month": "2022-05",
+      "pe": 20.44,
+      "pb": 4.24,
+      "dividend_yield": 1.43,
+      "gsec10": 7.38565,
+      "valuation_z": -0.5247838450559633,
+      "equity_tri": 23958.1,
+      "debt_tri": 1977.13
+    },
+    {
+      "month": "2022-06",
+      "pe": 19.5,
+      "pb": 4.03,
+      "dividend_yield": 1.41,
+      "gsec10": 7.529625,
+      "valuation_z": -0.8137190733243367,
+      "equity_tri": 22828.93,
+      "debt_tri": 1986.11
+    },
+    {
+      "month": "2022-07",
+      "pe": 20.73,
+      "pb": 4.12,
+      "dividend_yield": 1.29,
+      "gsec10": 7.40206,
+      "valuation_z": -0.35931193254575117,
+      "equity_tri": 24862.7,
+      "debt_tri": 2014.7
+    },
+    {
+      "month": "2022-08",
+      "pe": 21.2,
+      "pb": 4.12,
+      "dividend_yield": 1.41,
+      "gsec10": 7.27475,
+      "valuation_z": -0.3310832293602905,
+      "equity_tri": 25786.59,
+      "debt_tri": 2044.81
+    },
+    {
+      "month": "2022-09",
+      "pe": 20.64,
+      "pb": 4.02,
+      "dividend_yield": 1.32,
+      "gsec10": 7.280374,
+      "valuation_z": -0.4806679199638932,
+      "equity_tri": 24821.08,
+      "debt_tri": 2020.35
+    },
+    {
+      "month": "2022-10",
+      "pe": 21.42,
+      "pb": 4.23,
+      "dividend_yield": 1.25,
+      "gsec10": 7.464925,
+      "valuation_z": -0.057955815794603446,
+      "equity_tri": 26182.36,
+      "debt_tri": 2025.11
+    },
+    {
+      "month": "2022-11",
+      "pe": 22.54,
+      "pb": 4.4,
+      "dividend_yield": 1.28,
+      "gsec10": 7.357575,
+      "valuation_z": 0.26885030988615194,
+      "equity_tri": 27276.01,
+      "debt_tri": 2060.01
+    },
+    {
+      "month": "2022-12",
+      "pe": 21.79,
+      "pb": 4.25,
+      "dividend_yield": 1.27,
+      "gsec10": 7.29416,
+      "valuation_z": -0.023028427117971595,
+      "equity_tri": 26326.37,
+      "debt_tri": 2065.94
+    },
+    {
+      "month": "2023-01",
+      "pe": 20.73,
+      "pb": 4.14,
+      "dividend_yield": 1.39,
+      "gsec10": 7.39,
+      "valuation_z": -0.4194702497086535,
+      "equity_tri": 25685.94,
+      "debt_tri": 2074.54
+    },
+    {
+      "month": "2023-02",
+      "pe": 20.39,
+      "pb": 4.05,
+      "dividend_yield": 1.44,
+      "gsec10": 7.334525,
+      "valuation_z": -0.605362538824646,
+      "equity_tri": 25184.47,
+      "debt_tri": 2073.91
+    },
+    {
+      "month": "2023-03",
+      "pe": 20.44,
+      "pb": 4.06,
+      "dividend_yield": 1.44,
+      "gsec10": 7.36,
+      "valuation_z": -0.5750464650763338,
+      "equity_tri": 25266.06,
+      "debt_tri": 2103.72
+    },
+    {
+      "month": "2023-04",
+      "pe": 20.87,
+      "pb": 4.23,
+      "dividend_yield": 1.38,
+      "gsec10": 7.18,
+      "valuation_z": -0.44432073081355616,
+      "equity_tri": 26302.92,
+      "debt_tri": 2143.65
+    },
+    {
+      "month": "2023-05",
+      "pe": 21.59,
+      "pb": 4.33,
+      "dividend_yield": 1.36,
+      "gsec10": 7.0125,
+      "valuation_z": -0.2508148540851303,
+      "equity_tri": 27057.44,
+      "debt_tri": 2175.55
+    },
+    {
+      "month": "2023-06",
+      "pe": 22.36,
+      "pb": 4.5,
+      "dividend_yield": 1.41,
+      "gsec10": 7.054,
+      "valuation_z": 0.02121387248682187,
+      "equity_tri": 28059.65,
+      "debt_tri": 2170.41
+    },
+    {
+      "month": "2023-07",
+      "pe": 23.01,
+      "pb": 4.83,
+      "dividend_yield": 1.28,
+      "gsec10": 7.1125,
+      "valuation_z": 0.40109999030605625,
+      "equity_tri": 28910.43,
+      "debt_tri": 2174.23
+    },
+    {
+      "month": "2023-08",
+      "pe": 21.97,
+      "pb": 4.4,
+      "dividend_yield": 1.38,
+      "gsec10": 7.185,
+      "valuation_z": -0.047597258964435035,
+      "equity_tri": 28243.74,
+      "debt_tri": 2188.05
+    },
+    {
+      "month": "2023-09",
+      "pe": 22.21,
+      "pb": 3.46,
+      "dividend_yield": 1.37,
+      "gsec10": 7.172,
+      "valuation_z": -0.17284513017729472,
+      "equity_tri": 28807.77,
+      "debt_tri": 2188.69
+    },
+    {
+      "month": "2023-10",
+      "pe": 20.45,
+      "pb": 3.36,
+      "dividend_yield": 1.41,
+      "gsec10": 7.35,
+      "valuation_z": -0.686479065194804,
+      "equity_tri": 28017.36,
+      "debt_tri": 2180.98
+    },
+    {
+      "month": "2023-11",
+      "pe": 21.52,
+      "pb": 3.55,
+      "dividend_yield": 1.35,
+      "gsec10": 7.27,
+      "valuation_z": -0.3096606510676664,
+      "equity_tri": 29585.36,
+      "debt_tri": 2204.73
+    },
+    {
+      "month": "2023-12",
+      "pe": 23.17,
+      "pb": 3.83,
+      "dividend_yield": 1.28,
+      "gsec10": 7.224,
+      "valuation_z": 0.2712841250676022,
+      "equity_tri": 31933.93,
+      "debt_tri": 2232.79
+    },
+    {
+      "month": "2024-01",
+      "pe": 22.46,
+      "pb": 3.83,
+      "dividend_yield": 1.23,
+      "gsec10": 7.2025,
+      "valuation_z": 0.07850973759489482,
+      "equity_tri": 31939.59,
+      "debt_tri": 2251.03
+    },
+    {
+      "month": "2024-02",
+      "pe": 22.7,
+      "pb": 3.87,
+      "dividend_yield": 1.22,
+      "gsec10": 7.09,
+      "valuation_z": 0.1150064956811994,
+      "equity_tri": 32360.25,
+      "debt_tri": 2274.25
+    },
+    {
+      "month": "2024-03",
+      "pe": 22.88,
+      "pb": 3.94,
+      "dividend_yield": 1.2,
+      "gsec10": 7.068,
+      "valuation_z": 0.18654585911164795,
+      "equity_tri": 32867.23,
+      "debt_tri": 2290.54
+    },
+    {
+      "month": "2024-04",
+      "pe": 22.0,
+      "pb": 3.96,
+      "dividend_yield": 1.16,
+      "gsec10": 7.15,
+      "valuation_z": -0.017967412704255028,
+      "equity_tri": 33276.41,
+      "debt_tri": 2281.82
+    },
+    {
+      "month": "2024-05",
+      "pe": 21.4,
+      "pb": 3.95,
+      "dividend_yield": 1.28,
+      "gsec10": 7.054,
+      "valuation_z": -0.32354498005137494,
+      "equity_tri": 33285.9,
+      "debt_tri": 2322.94
+    },
+    {
+      "month": "2024-06",
+      "pe": 22.85,
+      "pb": 4.14,
+      "dividend_yield": 1.25,
+      "gsec10": 7.0225,
+      "valuation_z": 0.17275650693248323,
+      "equity_tri": 35539.16,
+      "debt_tri": 2331.82
+    },
+    {
+      "month": "2024-07",
+      "pe": 23.4,
+      "pb": 4.21,
+      "dividend_yield": 1.19,
+      "gsec10": 7.0075,
+      "valuation_z": 0.38233966326071567,
+      "equity_tri": 36959.48,
+      "debt_tri": 2359.49
+    },
+    {
+      "month": "2024-08",
+      "pe": 23.47,
+      "pb": 4.26,
+      "dividend_yield": 1.21,
+      "gsec10": 6.91,
+      "valuation_z": 0.35916937060950627,
+      "equity_tri": 37461.73,
+      "debt_tri": 2382.19
+    },
+    {
+      "month": "2024-09",
+      "pe": 24.26,
+      "pb": 3.87,
+      "dividend_yield": 1.16,
+      "gsec10": 6.8325,
+      "valuation_z": 0.488718119839307,
+      "equity_tri": 38315.21,
+      "debt_tri": 2414.22
+    },
+    {
+      "month": "2024-10",
+      "pe": 22.58,
+      "pb": 3.63,
+      "dividend_yield": 1.27,
+      "gsec10": 6.785,
+      "valuation_z": -0.1410007781598856,
+      "equity_tri": 35971.14,
+      "debt_tri": 2410.74
+    },
+    {
+      "month": "2024-11",
+      "pe": 22.21,
+      "pb": 3.6,
+      "dividend_yield": 1.27,
+      "gsec10": 6.812,
+      "valuation_z": -0.24673798929492183,
+      "equity_tri": 35878.82,
+      "debt_tri": 2432.76
+    },
+    {
+      "month": "2024-12",
+      "pe": 21.79,
+      "pb": 3.53,
+      "dividend_yield": 1.27,
+      "gsec10": 6.7775,
+      "valuation_z": -0.40542819109882783,
+      "equity_tri": 35155.77,
+      "debt_tri": 2445.95
+    },
+    {
+      "month": "2025-01",
+      "pe": 21.33,
+      "pb": 3.51,
+      "dividend_yield": 1.38,
+      "gsec10": 6.758,
+      "valuation_z": -0.6257554873877333,
+      "equity_tri": 34998.01,
+      "debt_tri": 2470.5
+    },
+    {
+      "month": "2025-02",
+      "pe": 19.67,
+      "pb": 3.29,
+      "dividend_yield": 1.45,
+      "gsec10": 6.7325,
+      "valuation_z": -1.2595907778780437,
+      "equity_tri": 32973.36,
+      "debt_tri": 2479.28
+    },
+    {
+      "month": "2025-03",
+      "pe": 21.37,
+      "pb": 3.48,
+      "dividend_yield": 1.32,
+      "gsec10": 6.6825,
+      "valuation_z": -0.6181623668496556,
+      "equity_tri": 35054.08,
+      "debt_tri": 2516.36
+    },
+    {
+      "month": "2025-04",
+      "pe": 21.94,
+      "pb": 3.6,
+      "dividend_yield": 1.29,
+      "gsec10": 6.455,
+      "valuation_z": -0.5018787868509594,
+      "equity_tri": 36274.87,
+      "debt_tri": 2568.97
+    },
+    {
+      "month": "2025-05",
+      "pe": 22.32,
+      "pb": 3.62,
+      "dividend_yield": 1.25,
+      "gsec10": 6.272,
+      "valuation_z": -0.4410440337817248,
+      "equity_tri": 36972.5,
+      "debt_tri": 2600.81
+    },
+    {
+      "month": "2025-06",
+      "pe": 22.97,
+      "pb": 3.7,
+      "dividend_yield": 1.24,
+      "gsec10": 6.3075,
+      "valuation_z": -0.20741700399262958,
+      "equity_tri": 38217.32,
+      "debt_tri": 2595.75
+    },
+    {
+      "month": "2025-07",
+      "pe": 21.93,
+      "pb": 3.38,
+      "dividend_yield": 1.38,
+      "gsec10": 6.35,
+      "valuation_z": -0.6511055603862868,
+      "equity_tri": 37158.88,
+      "debt_tri": 2598.34
+    },
+    {
+      "month": "2025-08",
+      "pe": 21.46,
+      "pb": 3.27,
+      "dividend_yield": 1.37,
+      "gsec10": 6.522,
+      "valuation_z": -0.734007419197982,
+      "equity_tri": 36709.0,
+      "debt_tri": 2572.43
+    },
+    {
+      "month": "2025-09",
+      "pe": 21.76,
+      "pb": 3.37,
+      "dividend_yield": 1.35,
+      "gsec10": 6.585,
+      "valuation_z": -0.5813986308507884,
+      "equity_tri": 36992.7,
+      "debt_tri": 2590.31
+    },
+    {
+      "month": "2025-10",
+      "pe": 22.64,
+      "pb": 3.52,
+      "dividend_yield": 1.29,
+      "gsec10": 6.482,
+      "valuation_z": -0.2958520372236201,
+      "equity_tri": 38700.6,
+      "debt_tri": 2610.01
+    },
+    {
+      "month": "2025-11",
+      "pe": 22.81,
+      "pb": 3.56,
+      "dividend_yield": 1.28,
+      "gsec10": 6.5375,
+      "valuation_z": -0.20580625818979334,
+      "equity_tri": 39443.91,
+      "debt_tri": 2616.64
+    },
+    {
+      "month": "2025-12",
+      "pe": 22.75,
+      "pb": 3.55,
+      "dividend_yield": 1.28,
+      "gsec10": 6.6325,
+      "valuation_z": -0.18289267123853628,
+      "equity_tri": 39333.55,
+      "debt_tri": 2613.56
+    },
+    {
+      "month": "2026-01",
+      "pe": 22.04,
+      "pb": 3.44,
+      "dividend_yield": 1.3,
+      "gsec10": 6.732,
+      "valuation_z": -0.3859975961356231,
+      "equity_tri": 38138.83,
+      "debt_tri": 2609.88
+    },
+    {
+      "month": "2026-02",
+      "pe": 22.03,
+      "pb": 3.42,
+      "dividend_yield": 1.31,
+      "gsec10": 6.77,
+      "valuation_z": -0.3819626831082501,
+      "equity_tri": 37943.67,
+      "debt_tri": 2628.8
+    },
+    {
+      "month": "2026-03",
+      "pe": 19.62,
+      "pb": 3.05,
+      "dividend_yield": 1.48,
+      "gsec10": 6.84,
+      "valuation_z": -1.2853349263537577,
+      "equity_tri": 33655.43,
+      "debt_tri": 2581.47
+    },
+    {
+      "month": "2026-04",
+      "pe": 20.94,
+      "pb": 3.29,
+      "dividend_yield": 1.38,
+      "gsec10": 7.05,
+      "valuation_z": -0.6600869597401038,
+      "equity_tri": 36174.8,
+      "debt_tri": 2596.52
+    },
+    {
+      "month": "2026-05",
+      "pe": 20.27,
+      "pb": 3.21,
+      "dividend_yield": 1.5,
+      "gsec10": 7.02,
+      "valuation_z": -0.9737621760497157,
+      "equity_tri": 35552.64,
+      "debt_tri": 2611.13
+    },
+    {
+      "month": "2026-06",
+      "pe": 20.58,
+      "pb": 3.12,
+      "dividend_yield": 1.47,
+      "gsec10": 6.89,
+      "valuation_z": -0.9313265456007526,
+      "equity_tri": 36145.88,
+      "debt_tri": 2671.22
+    },
+    {
+      "month": "2026-07",
+      "pe": 20.78,
+      "pb": 2.99,
+      "dividend_yield": 1.49,
+      "gsec10": 6.78,
+      "valuation_z": -0.9537607468487362,
+      "equity_tri": 37000.72,
+      "debt_tri": 2668.64
+    },
+    {
+      "month": "2026-08",
+      "pe": 20.36,
+      "pb": 2.92,
+      "dividend_yield": 1.44,
+      "gsec10": 6.84,
+      "valuation_z": -1.0430742458635134,
+      "equity_tri": 36579.0,
+      "debt_tri": 2661.42
+    },
+    {
+      "month": "2026-09",
+      "pe": 19.36,
+      "pb": 2.78,
+      "dividend_yield": 1.51,
+      "gsec10": 7.06,
+      "valuation_z": -1.3343572728441158,
+      "equity_tri": 34371.66,
+      "debt_tri": 2635.98
+    },
+    {
+      "month": "2026-10",
+      "pe": 19.3,
+      "pb": 2.83,
+      "dividend_yield": 1.42,
+      "gsec10": 7.38,
+      "valuation_z": -1.149454511794299,
+      "equity_tri": 35043.45,
+      "debt_tri": 2608.1
+    }
+  ]
 }

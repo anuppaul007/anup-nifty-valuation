@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T11:52:36+00:00",
+  "generated_at": "2026-12-03T16:00:25+00:00",
   "research_only": true,
   "live_model_changed": false,
   "live_allocation_changed": false,
-  "source_generated_on": "2026-11-25",
+  "source_generated_on": "2026-12-03",
   "source_scheme_codes": {
     "equity": 101349,
     "debt": 101758
@@ -32,21 +32,21 @@
       "one_way_turnover_cost_bps": 0.0,
       "dynamic": {
         "months": 248,
-        "cagr_pct": 12.679167530671599,
+        "cagr_pct": 12.780679561971976,
         "max_drawdown_pct": -37.99990551051305,
-        "ending_wealth_from_100": 1178.7861250989413,
+        "ending_wealth_from_100": 1200.928856140683,
         "total_one_way_turnover_x": 24.808861068208202,
         "annualised_one_way_turnover_x": 1.200428761364913
       },
       "exposure_matched_static": {
         "months": 248,
-        "cagr_pct": 10.153809501307865,
+        "cagr_pct": 10.214688558606166,
         "max_drawdown_pct": -31.513492490104056,
-        "ending_wealth_from_100": 737.8874160387019,
+        "ending_wealth_from_100": 746.3614629463752,
         "total_one_way_turnover_x": 2.635509424151869,
         "annualised_one_way_turnover_x": 0.1275246495557356
       },
-      "dynamic_minus_static_cagr_pp": 2.5253580293637334,
+      "dynamic_minus_static_cagr_pp": 2.5659910033658093,
       "dynamic_minus_static_max_drawdown_pp": -6.486413020408996,
       "dynamic_implementation_drag_vs_zero_friction_cagr_pp": 0.0,
       "dynamic_terminal_wealth_change_vs_zero_friction_pct": 0.0
@@ -55,70 +55,70 @@
       "one_way_turnover_cost_bps": 5.0,
       "dynamic": {
         "months": 248,
-        "cagr_pct": 12.611552622407874,
+        "cagr_pct": 12.713003739815854,
         "max_drawdown_pct": -38.04325112654392,
-        "ending_wealth_from_100": 1164.2535132465089,
+        "ending_wealth_from_100": 1186.1232586221229,
         "total_one_way_turnover_x": 24.808861068208202,
         "annualised_one_way_turnover_x": 1.200428761364913
       },
       "exposure_matched_static": {
         "months": 248,
-        "cagr_pct": 10.146786024596288,
+        "cagr_pct": 10.207661200207308,
         "max_drawdown_pct": -31.523716465184926,
-        "ending_wealth_from_100": 736.9156965942963,
+        "ending_wealth_from_100": 745.3785840812043,
         "total_one_way_turnover_x": 2.635509424151869,
         "annualised_one_way_turnover_x": 0.1275246495557356
       },
-      "dynamic_minus_static_cagr_pp": 2.464766597811586,
+      "dynamic_minus_static_cagr_pp": 2.505342539608545,
       "dynamic_minus_static_max_drawdown_pp": -6.519534661358996,
-      "dynamic_implementation_drag_vs_zero_friction_cagr_pp": -0.06761490826372452,
-      "dynamic_terminal_wealth_change_vs_zero_friction_pct": -1.2328455131088822
+      "dynamic_implementation_drag_vs_zero_friction_cagr_pp": -0.06767582215612222,
+      "dynamic_terminal_wealth_change_vs_zero_friction_pct": -1.2328455131088711
     },
     {
       "one_way_turnover_cost_bps": 10.0,
       "dynamic": {
         "months": 248,
-        "cagr_pct": 12.543971201921366,
+        "cagr_pct": 12.645361435605928,
         "max_drawdown_pct": -38.08657356699607,
-        "ending_wealth_from_100": 1149.8985698618053,
+        "ending_wealth_from_100": 1171.4986669579569,
         "total_one_way_turnover_x": 24.808861068208202,
         "annualised_one_way_turnover_x": 1.200428761364913
       },
       "exposure_matched_static": {
         "months": 248,
-        "cagr_pct": 10.139762920404305,
+        "cagr_pct": 10.20063421453392,
         "max_drawdown_pct": -31.533939107744214,
-        "ending_wealth_from_100": 735.9452464026635,
+        "ending_wealth_from_100": 744.3969890451596,
         "total_one_way_turnover_x": 2.635509424151869,
         "annualised_one_way_turnover_x": 0.1275246495557356
       },
-      "dynamic_minus_static_cagr_pp": 2.404208281517061,
+      "dynamic_minus_static_cagr_pp": 2.4447272210720072,
       "dynamic_minus_static_max_drawdown_pp": -6.552634459251859,
-      "dynamic_implementation_drag_vs_zero_friction_cagr_pp": -0.1351963287502329,
+      "dynamic_implementation_drag_vs_zero_friction_cagr_pp": -0.13531812636604812,
       "dynamic_terminal_wealth_change_vs_zero_friction_pct": -2.450618871571064
     },
     {
       "one_way_turnover_cost_bps": 25.0,
       "dynamic": {
         "months": 248,
-        "cagr_pct": 12.341427729094967,
+        "cagr_pct": 12.44263549249862,
         "max_drawdown_pct": -38.21640192378357,
-        "ending_wealth_from_100": 1107.8783402499912,
+        "ending_wealth_from_100": 1128.6891146498579,
         "total_one_way_turnover_x": 24.808861068208202,
         "annualised_one_way_turnover_x": 1.200428761364913
       },
       "exposure_matched_static": {
         "months": 248,
-        "cagr_pct": 10.118695842778669,
+        "cagr_pct": 10.179555493699288,
         "max_drawdown_pct": -31.564599041792984,
-        "ending_wealth_from_100": 733.0414949105826,
+        "ending_wealth_from_100": 741.4598902892313,
         "total_one_way_turnover_x": 2.635509424151869,
         "annualised_one_way_turnover_x": 0.1275246495557356
       },
-      "dynamic_minus_static_cagr_pp": 2.222731886316298,
+      "dynamic_minus_static_cagr_pp": 2.2630799987993324,
       "dynamic_minus_static_max_drawdown_pp": -6.651802881990587,
-      "dynamic_implementation_drag_vs_zero_friction_cagr_pp": -0.33773980157663175,
-      "dynamic_terminal_wealth_change_vs_zero_friction_pct": -6.0153223166754195
+      "dynamic_implementation_drag_vs_zero_friction_cagr_pp": -0.3380440694733551,
+      "dynamic_terminal_wealth_change_vs_zero_friction_pct": -6.015322316675398
     }
   ],
   "unmodelled": {
