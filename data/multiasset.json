@@ -1,10 +1,190 @@
 {
   "schema_version": 1,
   "model_version": "multiasset-research-v1",
-  "generated_at": "2026-12-03T15:56:15+00:00",
-  "status": "withheld",
-  "source_latest_generated_at": "2026-12-03T15:55:43+00:00",
-  "error": "RuntimeError: macro factor unavailable: us_real_10y",
-  "core_allocation": null,
-  "btc": null
+  "generated_at": "2026-12-04T21:31:16+00:00",
+  "status": "live",
+  "source_latest_generated_at": "2026-12-04T21:30:50+00:00",
+  "core_source": "V3.6 NIFTY equity/debt research signal; gold and silver are a diversification layer carved proportionally from both sleeves",
+  "core_signal_before_metals": {
+    "equity_pct": 70.87761983608942,
+    "debt_pct": 29.122380163910577,
+    "valuation_z": -0.6409361485731002,
+    "core_pct": 71.81978150596382,
+    "earnings_adjustment_pp": -0.9421616698743877,
+    "macro_adjustment_pp": 0,
+    "model_version": "3.13-reliability-1"
+  },
+  "core_allocation": {
+    "equity_pct": 61.679165543407166,
+    "debt_pct": 25.34289542032938,
+    "gold_pct": 10.022393456409281,
+    "silver_pct": 2.9555455798541677
+  },
+  "core_total_pct": 100.0,
+  "gold": {
+    "score": -0.5955213087181438,
+    "target_pct": 10.022393456409281,
+    "range_pct": [
+      8,
+      18
+    ],
+    "drivers": {
+      "real_yield": {
+        "value": 2.95,
+        "score": -0.8210398813328772,
+        "weight": 0.35,
+        "asof": "2026-12-03"
+      },
+      "broad_usd_3m": {
+        "value": 3.24753272311602,
+        "score": -0.6706278046655041,
+        "weight": 0.25,
+        "asof": "2026-11-30"
+      },
+      "gold_12m_momentum": {
+        "value": -10.20975609643825,
+        "score": -0.47032518565773646,
+        "weight": 0.25,
+        "asof": "2026-12-04"
+      },
+      "vix_stress": {
+        "value": 18.46,
+        "score": -0.15279401780551083,
+        "weight": 0.15,
+        "asof": "2026-12-03"
+      }
+    },
+    "market": {
+      "price": 3809.800048828125,
+      "asof": "2026-12-04",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
+      "ma200": 4383.911497802735,
+      "vs_ma200_pct": -13.095872242456553,
+      "momentum_12m_pct": -10.20975609643825,
+      "three_year_high": 5318.39990234375,
+      "drawdown_from_3y_high_pct": -28.36567165343856,
+      "observations": 756
+    }
+  },
+  "silver": {
+    "score": -0.15555840575595206,
+    "target_pct": 2.9555455798541677,
+    "range_pct": [
+      0,
+      7
+    ],
+    "drivers": {
+      "gold_silver_ratio": {
+        "value": 82.2495698171136,
+        "z": 0.15624017147365382,
+        "score": 0.10378505276755365,
+        "weight": 0.45,
+        "observations": 755
+      },
+      "china_industrial": {
+        "value": 49.4,
+        "score": -0.21651806149302932,
+        "weight": 0.3,
+        "asof": "2026-11-30"
+      },
+      "silver_12m_momentum": {
+        "value": -18.51812831748546,
+        "score": -0.5492250442137696,
+        "weight": 0.25,
+        "asof": "2026-12-04"
+      }
+    },
+    "market": {
+      "price": 46.31999969482422,
+      "asof": "2026-12-04",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SI=F",
+      "ma200": 65.933014793396,
+      "vs_ma200_pct": -29.74688046653111,
+      "momentum_12m_pct": -18.51812831748546,
+      "three_year_high": 115.08000183105469,
+      "drawdown_from_3y_high_pct": -59.74974021739663,
+      "observations": 756
+    }
+  },
+  "btc": {
+    "score": -0.2701274134013324,
+    "tactical_signal_pct": 2.5,
+    "range_pct": [
+      0,
+      10
+    ],
+    "included_in_core_100pct": false,
+    "drivers": {
+      "price_vs_200d": {
+        "value": -32.78714544790839,
+        "score": -0.9273826637983658,
+        "weight": 0.3,
+        "asof": "2026-12-04"
+      },
+      "btc_12m_momentum": {
+        "value": -48.18117117263777,
+        "score": -0.665721465218222,
+        "weight": 0.2,
+        "asof": "2026-12-04"
+      },
+      "global_liquidity": {
+        "value": -0.38551617454250087,
+        "score": -0.38551617454250087,
+        "weight": 0.25,
+        "asof": "2026-12-04T21:30:50+00:00"
+      },
+      "drawdown_value": {
+        "value": -61.72686000108716,
+        "score": 0.950442889669788,
+        "weight": 0.25,
+        "asof": "2026-12-04"
+      }
+    },
+    "market": {
+      "price": 47746.7109375,
+      "asof": "2026-12-04",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD",
+      "ma200": 71038.064453125,
+      "vs_ma200_pct": -32.78714544790839,
+      "momentum_12m_pct": -48.18117117263777,
+      "three_year_high": 124752.53125,
+      "drawdown_from_3y_high_pct": -61.72686000108716,
+      "observations": 1097
+    }
+  },
+  "btc_policy": "Separate tactical signal only. It is excluded from the retirement-core 100% allocation and is not funded by mechanically reducing the core portfolio.",
+  "assumptions": {
+    "gold_target_rule": "13% + 5% \u00d7 score, clipped to 8\u201318%",
+    "silver_target_rule": "3.5% + 3.5% \u00d7 score, clipped to 0\u20137%",
+    "metals_total_cap_pct": 25,
+    "btc_signal_steps_pct": [
+      0,
+      2.5,
+      5,
+      7.5,
+      10
+    ],
+    "optimization": "None. Parameters are transparent research assumptions pending dedicated historical validation."
+  },
+  "sources": [
+    {
+      "name": "Yahoo Finance Gold futures",
+      "symbol": "GC=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F"
+    },
+    {
+      "name": "Yahoo Finance Silver futures",
+      "symbol": "SI=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SI=F"
+    },
+    {
+      "name": "Yahoo Finance Bitcoin USD",
+      "symbol": "BTC-USD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD"
+    },
+    {
+      "name": "Existing V3.6 macro packet",
+      "role": "US real yield, broad USD, VIX, global liquidity and China industrial cycle"
+    }
+  ]
 }
