@@ -2,209 +2,209 @@
   "status": "complete",
   "schema_version": 1,
   "audit_version": "multiasset-robustness-v2",
-  "generated_at": "2026-11-28T21:50:44+00:00",
+  "generated_at": "2026-12-05T21:59:13+00:00",
   "history_start": "2000-01",
-  "history_end": "2026-11",
-  "months": 323,
+  "history_end": "2026-12",
+  "months": 324,
   "live_model_changed": false,
   "static_vs_dynamic": {
     "common_start": "2006-05",
     "baseline": {
-      "cagr_pct": 12.525915779491559,
+      "cagr_pct": 12.532829915461917,
       "max_drawdown_pct": -38.082535568453615,
-      "annualized_volatility_pct": 15.72830334273493,
-      "calmar": 0.3289149630537636,
-      "sortino": 1.114490653966114,
-      "average_monthly_turnover_pct": 9.481781376518219,
-      "months": 247
+      "annualized_volatility_pct": 15.726265762230623,
+      "calmar": 0.3290965196614619,
+      "sortino": 1.1161511846627794,
+      "average_monthly_turnover_pct": 9.504032258064516,
+      "months": 248
     },
     "dynamic_research_v1": {
-      "cagr_pct": 13.111577551905441,
+      "cagr_pct": 13.088973849493279,
       "max_drawdown_pct": -33.283169763563215,
-      "annualized_volatility_pct": 13.348834031727153,
-      "calmar": 0.3939401699131239,
-      "sortino": 1.320407013146078,
-      "average_monthly_turnover_pct": 8.19376201379074,
-      "months": 247
+      "annualized_volatility_pct": 13.33552533108696,
+      "calmar": 0.39326103680853275,
+      "sortino": 1.3200822540136554,
+      "average_monthly_turnover_pct": 8.22835021637765,
+      "months": 248
     },
     "static_gold_10": {
-      "cagr_pct": 12.847716237521102,
+      "cagr_pct": 12.835131897185125,
       "max_drawdown_pct": -34.0941406617859,
-      "annualized_volatility_pct": 14.061732171997429,
-      "calmar": 0.37683062215794,
-      "sortino": 1.214789928754924,
-      "average_monthly_turnover_pct": 8.533603238866398,
-      "months": 247
+      "annualized_volatility_pct": 14.051946618678057,
+      "calmar": 0.3764615164966238,
+      "sortino": 1.215450944128753,
+      "average_monthly_turnover_pct": 8.564516129032258,
+      "months": 248
     },
     "static_gold_15": {
-      "cagr_pct": 12.983213913248148,
+      "cagr_pct": 12.96061833497677,
       "max_drawdown_pct": -32.38944719525794,
-      "annualized_volatility_pct": 13.32678474723994,
-      "calmar": 0.4008470362269409,
-      "sortino": 1.2692182792685345,
-      "average_monthly_turnover_pct": 8.059514170040487,
-      "months": 247
+      "annualized_volatility_pct": 13.313766788219915,
+      "calmar": 0.400149414617805,
+      "sortino": 1.2692737221342698,
+      "average_monthly_turnover_pct": 8.09475806451613,
+      "months": 248
     },
     "static_gold10_silver5": {
-      "cagr_pct": 12.976353440231847,
+      "cagr_pct": 12.953241474718102,
       "max_drawdown_pct": -33.984179415764245,
-      "annualized_volatility_pct": 13.72635350573569,
-      "calmar": 0.38183512632388306,
-      "sortino": 1.2706827598106618,
-      "average_monthly_turnover_pct": 8.059514170040487,
-      "months": 247
+      "annualized_volatility_pct": 13.711378365117502,
+      "calmar": 0.3811550461833273,
+      "sortino": 1.2702472738386663,
+      "average_monthly_turnover_pct": 8.09475806451613,
+      "months": 248
     },
     "static_neutral_13_3_5": {
-      "cagr_pct": 13.016984633482064,
+      "cagr_pct": 12.990981382280031,
       "max_drawdown_pct": -32.99961847163909,
-      "annualized_volatility_pct": 13.398653025891614,
-      "calmar": 0.39445864032244105,
-      "sortino": 1.2968606462542862,
-      "average_monthly_turnover_pct": 7.917287449392712,
-      "months": 247
+      "annualized_volatility_pct": 13.383478697174143,
+      "calmar": 0.3936706539030107,
+      "sortino": 1.2962948202887914,
+      "average_monthly_turnover_pct": 7.953830645161291,
+      "months": 248
     },
     "dynamic_minus_static_neutral": {
-      "cagr_pp": 0.09459291842337691,
+      "cagr_pp": 0.09799246721324728,
       "max_drawdown_pp": -0.28355129192412676,
-      "volatility_pp": -0.04981899416446112,
-      "calmar_delta": -0.0005184704093171288
+      "volatility_pp": -0.04795336608718337,
+      "calmar_delta": -0.00040961709447795425
     }
   },
   "funding_rule_audit": {
     "common_start": "2006-05",
     "baseline": {
-      "cagr_pct": 12.525915779491559,
+      "cagr_pct": 12.532829915461917,
       "max_drawdown_pct": -38.082535568453615,
-      "annualized_volatility_pct": 15.72830334273493,
-      "calmar": 0.3289149630537636,
-      "sortino": 1.114490653966114,
-      "average_monthly_turnover_pct": 9.481781376518219,
-      "months": 247
+      "annualized_volatility_pct": 15.726265762230623,
+      "calmar": 0.3290965196614619,
+      "sortino": 1.1161511846627794,
+      "average_monthly_turnover_pct": 9.504032258064516,
+      "months": 248
     },
     "variants": {
       "proportional": {
-        "cagr_pct": 13.111577551905441,
+        "cagr_pct": 13.088973849493279,
         "max_drawdown_pct": -33.283169763563215,
-        "annualized_volatility_pct": 13.348834031727153,
-        "calmar": 0.3939401699131239,
-        "sortino": 1.320407013146078,
-        "average_monthly_turnover_pct": 8.19376201379074,
-        "months": 247
+        "annualized_volatility_pct": 13.33552533108696,
+        "calmar": 0.39326103680853275,
+        "sortino": 1.3200822540136554,
+        "average_monthly_turnover_pct": 8.22835021637765,
+        "months": 248
       },
       "equity_first": {
-        "cagr_pct": 13.39268900681503,
+        "cagr_pct": 13.368784515612164,
         "max_drawdown_pct": -33.04999033484021,
-        "annualized_volatility_pct": 12.822462173141336,
-        "calmar": 0.40522520191774153,
-        "sortino": 1.3386525780213845,
-        "average_monthly_turnover_pct": 8.992329946761442,
-        "months": 247
+        "annualized_volatility_pct": 12.810171526563046,
+        "calmar": 0.404501919067711,
+        "sortino": 1.3389939526472652,
+        "average_monthly_turnover_pct": 9.016554422782564,
+        "months": 248
       },
       "debt_first": {
-        "cagr_pct": 13.235558930785762,
+        "cagr_pct": 13.218415691697905,
         "max_drawdown_pct": -34.388910950403925,
-        "annualized_volatility_pct": 14.374831641803917,
-        "calmar": 0.3848786880711121,
-        "sortino": 1.2530642079766143,
-        "average_monthly_turnover_pct": 8.712388653200733,
-        "months": 247
+        "annualized_volatility_pct": 14.362545856585227,
+        "calmar": 0.3843801773996755,
+        "sortino": 1.2528274698318054,
+        "average_monthly_turnover_pct": 8.7861290215346,
+        "months": 248
       }
     }
   },
   "gold_silver_ratio_lookback_audit": {
     "common_start": "2008-10",
     "baseline": {
-      "cagr_pct": 12.05018772345312,
+      "cagr_pct": 12.058489973435126,
       "max_drawdown_pct": -14.321936346259678,
-      "annualized_volatility_pct": 15.054449088493756,
-      "calmar": 0.8413797849758041,
-      "sortino": 1.1187456552642228,
-      "average_monthly_turnover_pct": 8.587155963302754,
-      "months": 218
+      "annualized_volatility_pct": 15.055095651408285,
+      "calmar": 0.8419594726508002,
+      "sortino": 1.121055791255554,
+      "average_monthly_turnover_pct": 8.616438356164386,
+      "months": 219
     },
     "variants": {
       "live_3y_legacy": {
         "first_eligible": "2006-05",
         "performance": {
-          "cagr_pct": 12.657158660993417,
+          "cagr_pct": 12.632126514318976,
           "max_drawdown_pct": -9.587454919767069,
-          "annualized_volatility_pct": 12.942259239814598,
-          "calmar": 1.3201792099066192,
-          "sortino": 1.3106146164167538,
-          "average_monthly_turnover_pct": 7.4714867070164335,
-          "months": 218
+          "annualized_volatility_pct": 12.928397985016396,
+          "calmar": 1.3175682827227186,
+          "sortino": 1.310505509349525,
+          "average_monthly_turnover_pct": 7.513953143310167,
+          "months": 219
         }
       },
       "3y_full": {
         "first_eligible": "2006-05",
         "performance": {
-          "cagr_pct": 12.657158660993417,
+          "cagr_pct": 12.632126514318976,
           "max_drawdown_pct": -9.587454919767069,
-          "annualized_volatility_pct": 12.942259239814598,
-          "calmar": 1.3201792099066192,
-          "sortino": 1.3106146164167538,
-          "average_monthly_turnover_pct": 7.4714867070164335,
-          "months": 218
+          "annualized_volatility_pct": 12.928397985016396,
+          "calmar": 1.3175682827227186,
+          "sortino": 1.310505509349525,
+          "average_monthly_turnover_pct": 7.513953143310167,
+          "months": 219
         }
       },
       "5y": {
         "first_eligible": "2006-05",
         "performance": {
-          "cagr_pct": 12.693190564001956,
+          "cagr_pct": 12.66844832435805,
           "max_drawdown_pct": -9.593082266832342,
-          "annualized_volatility_pct": 12.952411296341444,
-          "calmar": 1.3231608164028887,
-          "sortino": 1.3193546290255027,
-          "average_monthly_turnover_pct": 7.462555290517038,
-          "months": 218
+          "annualized_volatility_pct": 12.93872106739364,
+          "calmar": 1.3205816412268923,
+          "sortino": 1.319230459631319,
+          "average_monthly_turnover_pct": 7.5049848839487785,
+          "months": 219
         }
       },
       "7y": {
         "first_eligible": "2006-06",
         "performance": {
-          "cagr_pct": 12.67771347601836,
+          "cagr_pct": 12.652887908656929,
           "max_drawdown_pct": -9.613236636589628,
-          "annualized_volatility_pct": 12.963152640426049,
-          "calmar": 1.3187768027851106,
-          "sortino": 1.3172727476205028,
-          "average_monthly_turnover_pct": 7.460060215235985,
-          "months": 218
+          "annualized_volatility_pct": 12.94935993135228,
+          "calmar": 1.3161943668896974,
+          "sortino": 1.3171333399274459,
+          "average_monthly_turnover_pct": 7.502525022696112,
+          "months": 219
         }
       },
       "10y": {
         "first_eligible": "2008-10",
         "performance": {
-          "cagr_pct": 12.673362650875397,
+          "cagr_pct": 12.648490005457047,
           "max_drawdown_pct": -9.609234756506657,
-          "annualized_volatility_pct": 12.966996295850949,
-          "calmar": 1.31887324766355,
-          "sortino": 1.3175765270317226,
-          "average_monthly_turnover_pct": 7.446029527143199,
-          "months": 218
+          "annualized_volatility_pct": 12.953158442542303,
+          "calmar": 1.31628483703059,
+          "sortino": 1.317423244584639,
+          "average_monthly_turnover_pct": 7.488570565386916,
+          "months": 219
         }
       },
       "expanding": {
         "first_eligible": "2006-05",
         "performance": {
-          "cagr_pct": 12.682277004948329,
+          "cagr_pct": 12.655148391389703,
           "max_drawdown_pct": -9.609234756506657,
-          "annualized_volatility_pct": 12.968155209213933,
-          "calmar": 1.3198009338215861,
-          "sortino": 1.312802885478444,
-          "average_monthly_turnover_pct": 7.4271132733173495,
-          "months": 218
+          "annualized_volatility_pct": 12.95307472256335,
+          "calmar": 1.3169777523460524,
+          "sortino": 1.3124731915706807,
+          "average_monthly_turnover_pct": 7.4702583114942005,
+          "months": 219
         }
       },
       "5y_robust_median_mad": {
         "first_eligible": "2006-05",
         "performance": {
-          "cagr_pct": 12.712758931494683,
+          "cagr_pct": 12.689024936592986,
           "max_drawdown_pct": -9.592756147728988,
-          "annualized_volatility_pct": 12.9536682864137,
-          "calmar": 1.3252457099625463,
-          "sortino": 1.3211689688397341,
-          "average_monthly_turnover_pct": 7.466318826902536,
-          "months": 218
+          "annualized_volatility_pct": 12.940584472268894,
+          "calmar": 1.3227715519065932,
+          "sortino": 1.3211471051496775,
+          "average_monthly_turnover_pct": 7.508492190712304,
+          "months": 219
         }
       }
     }
@@ -213,101 +213,101 @@
     "common_start": "2006-05",
     "gold": {
       "full": {
-        "cagr_pct": 13.111577551905441,
+        "cagr_pct": 13.088973849493279,
         "max_drawdown_pct": -33.283169763563215,
-        "annualized_volatility_pct": 13.348834031727153,
-        "calmar": 0.3939401699131239,
-        "sortino": 1.320407013146078,
-        "average_monthly_turnover_pct": 8.19376201379074,
-        "months": 247
+        "annualized_volatility_pct": 13.33552533108696,
+        "calmar": 0.39326103680853275,
+        "sortino": 1.3200822540136554,
+        "average_monthly_turnover_pct": 8.22835021637765,
+        "months": 248
       },
       "drop_real_yield": {
-        "cagr_pct": 13.178276301794556,
+        "cagr_pct": 13.153291336106165,
         "max_drawdown_pct": -33.022000746290246,
-        "annualized_volatility_pct": 13.324564697953093,
-        "calmar": 0.3990756466588424,
-        "sortino": 1.3218044287854527,
-        "average_monthly_turnover_pct": 8.297896869502388,
-        "months": 247,
-        "delta_cagr_pp_vs_full": 0.06669874988911495,
-        "delta_calmar_vs_full": 0.005135476745718459
+        "annualized_volatility_pct": 13.310239871269541,
+        "calmar": 0.39831903091407417,
+        "sortino": 1.3213115653464376,
+        "average_monthly_turnover_pct": 8.332622644829188,
+        "months": 248,
+        "delta_cagr_pp_vs_full": 0.06431748661288594,
+        "delta_calmar_vs_full": 0.005057994105541419
       },
       "drop_broad_usd_3m": {
-        "cagr_pct": 13.121127651523157,
+        "cagr_pct": 13.098864978570667,
         "max_drawdown_pct": -32.92391013740883,
-        "annualized_volatility_pct": 13.264958393514345,
-        "calmar": 0.3985288380621188,
-        "sortino": 1.3296223781440877,
-        "average_monthly_turnover_pct": 8.150449001437138,
-        "months": 247,
-        "delta_cagr_pp_vs_full": 0.009550099617715802,
-        "delta_calmar_vs_full": 0.00458866814899489
+        "annualized_volatility_pct": 13.252082758002674,
+        "calmar": 0.39785265249182733,
+        "sortino": 1.3293427178766581,
+        "average_monthly_turnover_pct": 8.18512655512192,
+        "months": 248,
+        "delta_cagr_pp_vs_full": 0.009891129077388428,
+        "delta_calmar_vs_full": 0.004591615683294581
       },
       "drop_gold_12m_momentum": {
-        "cagr_pct": 13.038750576344116,
+        "cagr_pct": 13.017069030256344,
         "max_drawdown_pct": -33.55913127558896,
-        "annualized_volatility_pct": 13.407590467888392,
-        "calmar": 0.3885306347553923,
-        "sortino": 1.3093483844943723,
-        "average_monthly_turnover_pct": 8.262942275026482,
-        "months": 247,
-        "delta_cagr_pp_vs_full": -0.07282697556132511,
-        "delta_calmar_vs_full": -0.005409535157731626
+        "annualized_volatility_pct": 13.394502927283927,
+        "calmar": 0.3878845648106812,
+        "sortino": 1.3090701403037837,
+        "average_monthly_turnover_pct": 8.297047672236419,
+        "months": 248,
+        "delta_cagr_pp_vs_full": -0.07190481923693426,
+        "delta_calmar_vs_full": -0.005376471997851573
       },
       "drop_vix_stress": {
-        "cagr_pct": 13.113946396400422,
+        "cagr_pct": 13.09204578772678,
         "max_drawdown_pct": -33.555544249908294,
-        "annualized_volatility_pct": 13.395392054176408,
-        "calmar": 0.3908131037521843,
-        "sortino": 1.3194195666727258,
-        "average_monthly_turnover_pct": 8.207838862067481,
-        "months": 247,
-        "delta_cagr_pp_vs_full": 0.0023688444949812038,
-        "delta_calmar_vs_full": -0.0031270661609396067
+        "annualized_volatility_pct": 13.382297984283865,
+        "calmar": 0.39016043638638226,
+        "sortino": 1.319139416794186,
+        "average_monthly_turnover_pct": 8.242199134655971,
+        "months": 248,
+        "delta_cagr_pp_vs_full": 0.0030719382335018253,
+        "delta_calmar_vs_full": -0.00310060042215049
       }
     },
     "silver": {
       "full": {
-        "cagr_pct": 13.111577551905441,
+        "cagr_pct": 13.088973849493279,
         "max_drawdown_pct": -33.283169763563215,
-        "annualized_volatility_pct": 13.348834031727153,
-        "calmar": 0.3939401699131239,
-        "sortino": 1.320407013146078,
-        "average_monthly_turnover_pct": 8.19376201379074,
-        "months": 247
+        "annualized_volatility_pct": 13.33552533108696,
+        "calmar": 0.39326103680853275,
+        "sortino": 1.3200822540136554,
+        "average_monthly_turnover_pct": 8.22835021637765,
+        "months": 248
       },
       "drop_gold_silver_ratio": {
-        "cagr_pct": 12.956686699074282,
+        "cagr_pct": 12.934038517203227,
         "max_drawdown_pct": -33.69931000157359,
-        "annualized_volatility_pct": 13.411112700734998,
-        "calmar": 0.38447928751268995,
-        "sortino": 1.2963275544102872,
-        "average_monthly_turnover_pct": 8.26124559265288,
-        "months": 247,
-        "delta_cagr_pp_vs_full": -0.15489085283115855,
-        "delta_calmar_vs_full": -0.009460882400433968
+        "annualized_volatility_pct": 13.39744549920524,
+        "calmar": 0.38380722087779456,
+        "sortino": 1.2959252724662234,
+        "average_monthly_turnover_pct": 8.295612282452518,
+        "months": 248,
+        "delta_cagr_pp_vs_full": -0.15493533229005152,
+        "delta_calmar_vs_full": -0.009453815930738185
       },
       "drop_china_industrial": {
-        "cagr_pct": 13.205713191583213,
+        "cagr_pct": 13.182455292635753,
         "max_drawdown_pct": -33.19849069446563,
-        "annualized_volatility_pct": 13.360341751744063,
-        "calmar": 0.39778052903425143,
-        "sortino": 1.3260988415630102,
-        "average_monthly_turnover_pct": 8.230103706508661,
-        "months": 247,
-        "delta_cagr_pp_vs_full": 0.09413563967777172,
-        "delta_calmar_vs_full": 0.0038403591211275123
+        "annualized_volatility_pct": 13.346732924874269,
+        "calmar": 0.3970799580606639,
+        "sortino": 1.3257758701669224,
+        "average_monthly_turnover_pct": 8.264671360048812,
+        "months": 248,
+        "delta_cagr_pp_vs_full": 0.09348144314247442,
+        "delta_calmar_vs_full": 0.0038189212521311244
       },
       "drop_silver_12m_momentum": {
-        "cagr_pct": 13.13309418054034,
+        "cagr_pct": 13.111137592926703,
         "max_drawdown_pct": -33.057101252308286,
-        "annualized_volatility_pct": 13.306238699764696,
-        "calmar": 0.3972851122154364,
-        "sortino": 1.3255329432833771,
-        "average_monthly_turnover_pct": 8.278162726894605,
-        "months": 247,
-        "delta_cagr_pp_vs_full": 0.021516628634898893,
-        "delta_calmar_vs_full": 0.0033449423023124703
+        "annualized_volatility_pct": 13.293437832560834,
+        "calmar": 0.3966209103712985,
+        "sortino": 1.3252899316669675,
+        "average_monthly_turnover_pct": 8.31225590781805,
+        "months": 248,
+        "delta_cagr_pp_vs_full": 0.022163743433424088,
+        "delta_calmar_vs_full": 0.003359873562765736
       }
     }
   },
@@ -336,40 +336,40 @@
     },
     "reference": {
       "baseline": {
-        "cagr_pct": 12.525915779491559,
+        "cagr_pct": 12.532829915461917,
         "max_drawdown_pct": -38.082535568453615,
-        "annualized_volatility_pct": 15.72830334273493,
-        "calmar": 0.3289149630537636,
-        "sortino": 1.114490653966114,
-        "average_monthly_turnover_pct": 9.481781376518219,
-        "months": 247
+        "annualized_volatility_pct": 15.726265762230623,
+        "calmar": 0.3290965196614619,
+        "sortino": 1.1161511846627794,
+        "average_monthly_turnover_pct": 9.504032258064516,
+        "months": 248
       },
       "published_dynamic": {
-        "cagr_pct": 13.111577551905441,
+        "cagr_pct": 13.088973849493279,
         "max_drawdown_pct": -33.283169763563215,
-        "annualized_volatility_pct": 13.348834031727153,
-        "calmar": 0.3939401699131239,
-        "sortino": 1.320407013146078,
-        "average_monthly_turnover_pct": 8.19376201379074,
-        "months": 247
+        "annualized_volatility_pct": 13.33552533108696,
+        "calmar": 0.39326103680853275,
+        "sortino": 1.3200822540136554,
+        "average_monthly_turnover_pct": 8.22835021637765,
+        "months": 248
       },
       "static_neutral_13_3_5": {
-        "cagr_pct": 13.016984633482064,
+        "cagr_pct": 12.990981382280031,
         "max_drawdown_pct": -32.99961847163909,
-        "annualized_volatility_pct": 13.398653025891614,
-        "calmar": 0.39445864032244105,
-        "sortino": 1.2968606462542862,
-        "average_monthly_turnover_pct": 7.917287449392712,
-        "months": 247
+        "annualized_volatility_pct": 13.383478697174143,
+        "calmar": 0.3936706539030107,
+        "sortino": 1.2962948202887914,
+        "average_monthly_turnover_pct": 7.953830645161291,
+        "months": 248
       }
     },
     "distribution": {
       "cagr_pct": {
-        "min": 13.031493405494299,
-        "p10": 13.073829243760962,
-        "median": 13.113794182679772,
-        "p90": 13.15357205074606,
-        "max": 13.189874417091696
+        "min": 13.012915267055035,
+        "p10": 13.053557566457918,
+        "median": 13.091020408887033,
+        "p90": 13.128975308844435,
+        "max": 13.16509738258025
       },
       "max_drawdown_pct": {
         "min": -33.95930560372231,
@@ -379,52 +379,52 @@
         "max": -32.68184962497871
       },
       "annualized_volatility_pct": {
-        "min": 13.146268645112407,
-        "p10": 13.200293879244924,
-        "median": 13.34372531808802,
-        "p90": 13.505181021235806,
-        "max": 13.579546746862892
+        "min": 13.131982440119627,
+        "p10": 13.186349144757669,
+        "median": 13.330602289046539,
+        "p90": 13.492742376271124,
+        "max": 13.568052508995013
       },
       "calmar": {
-        "min": 0.38419913387022014,
-        "p10": 0.38818898216086123,
-        "median": 0.3941145743379416,
-        "p90": 0.4001820494530029,
-        "max": 0.4030746790771795
+        "min": 0.38365045059797204,
+        "p10": 0.3875703053173236,
+        "median": 0.3934252263614652,
+        "p90": 0.39938628813435806,
+        "max": 0.40225466850214975
       }
     },
     "pass_rates_pct": {
       "cagr_above_baseline": 100.0,
       "calmar_above_baseline": 100.0,
-      "calmar_above_static_neutral": 48.199999999999996,
+      "calmar_above_static_neutral": 48.4,
       "cagr_above_baseline_and_drawdown_no_worse": 100.0
     }
   },
   "btc_era_audit": {
     "status": "complete",
     "period_start": "2015-10",
-    "period_end": "2026-11",
+    "period_end": "2026-12",
     "core_without_funded_btc": {
-      "cagr_pct": 11.887582714338096,
+      "cagr_pct": 11.848475438989858,
       "max_drawdown_pct": -7.59040683913631,
-      "annualized_volatility_pct": 7.848931276325549,
-      "calmar": 1.566132483577224,
-      "sortino": 2.1720640907728566,
-      "average_monthly_turnover_pct": 7.674127020423644,
-      "months": 133
+      "annualized_volatility_pct": 7.860920614843897,
+      "calmar": 1.5609802860498663,
+      "sortino": 2.175535868421668,
+      "average_monthly_turnover_pct": 7.7420188803857375,
+      "months": 134
     },
     "funded_btc_variant": {
-      "cagr_pct": 17.000331368484446,
+      "cagr_pct": 16.871424157004643,
       "max_drawdown_pct": -8.921195867517085,
-      "annualized_volatility_pct": 9.395748798877872,
-      "calmar": 1.9056112679225277,
-      "sortino": 2.9938151143216274,
-      "average_monthly_turnover_pct": 7.557391633437864,
-      "months": 133
+      "annualized_volatility_pct": 9.40452873976899,
+      "calmar": 1.8911617240055325,
+      "sortino": 2.993170382850657,
+      "average_monthly_turnover_pct": 7.62493389320756,
+      "months": 134
     },
     "signal_distribution": {
       "10.0%": 12,
-      "2.5%": 15,
+      "2.5%": 16,
       "5.0%": 56,
       "7.5%": 50
     },
@@ -436,14 +436,14 @@
         "positive_btc_month_pct": 25.0
       },
       "2.5%": {
-        "months": 15,
-        "mean_btc_month_return_pct": -0.7558820646113062,
-        "median_btc_month_return_pct": -0.44653658474641533,
-        "positive_btc_month_pct": 46.666666666666664
+        "months": 16,
+        "mean_btc_month_return_pct": -2.3925287111965385,
+        "median_btc_month_return_pct": -1.082951049341141,
+        "positive_btc_month_pct": 43.75
       },
       "5.0%": {
         "months": 56,
-        "mean_btc_month_return_pct": 3.474900501179362,
+        "mean_btc_month_return_pct": 3.4469562679010024,
         "median_btc_month_return_pct": 4.566198215844064,
         "positive_btc_month_pct": 53.57142857142857
       },
@@ -454,7 +454,7 @@
         "positive_btc_month_pct": 66.0
       }
     },
-    "momentum_value_opposition_rate_pct": 69.17293233082707,
+    "momentum_value_opposition_rate_pct": 69.40298507462687,
     "note": "This isolates the BTC-available era; pre-BTC crises such as 2008 cannot determine the BTC variant's max drawdown."
   },
   "decision_gate": {
