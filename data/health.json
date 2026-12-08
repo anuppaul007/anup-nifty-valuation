@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T08:17:24+00:00",
-  "source_commit": "2083e73b5534d8ec8c00336779ce612f86e7e10c",
+  "checked_at": "2026-12-08T02:02:49+00:00",
+  "source_commit": "af923897065c620c649ca3d0b3c8d8bfd4ad43f1",
   "packet_generated_at": "2026-12-04T21:30:50+00:00",
-  "status": "healthy",
+  "status": "attention_required",
   "checks": [
     {
       "name": "packet_freshness",
-      "ok": true,
-      "detail": "Packet age 58.78 hours; maximum 72 hours"
+      "ok": false,
+      "detail": "Packet age 76.53 hours; maximum 72 hours"
     },
     {
       "name": "published_bytes",
@@ -22,8 +22,8 @@
     },
     {
       "name": "allocation_inputs",
-      "ok": true,
-      "detail": "Defined input gates passed"
+      "ok": false,
+      "detail": "earnings-cycle history is incomplete or stale"
     }
   ],
   "scope": "Operational checks only; not investment validation. A delayed watchdog can also miss failures; the website checks this status age."
