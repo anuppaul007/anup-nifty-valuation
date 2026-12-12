@@ -5,98 +5,98 @@
   "decision": "NOT_ELIGIBLE_FOR_PROMOTION",
   "decision_reason": "Every critical gate must pass; no composite score averages away failures. Timing-skill tests remove the strategy beta by using exposure-matched residuals.",
   "fair_null_and_timing": {
-    "months": 66,
-    "mean_equity_pct": 55.05396474042674,
+    "months": 67,
+    "mean_equity_pct": 55.4968418488948,
     "dynamic_net": {
-      "months": 66,
-      "cagr_pct": 7.574772087236514,
-      "annual_vol_pct": 9.03367738975427,
+      "months": 67,
+      "cagr_pct": 9.59536736195259,
+      "annual_vol_pct": 10.098170566724903,
       "max_drawdown_pct": -9.732443154996906,
-      "sortino_0": 1.4324813150220121,
-      "calmar": 0.7783011898042699,
-      "ending_wealth_from_100": 149.4195384357419,
+      "sortino_0": 1.8282956912972186,
+      "calmar": 0.9859155824635936,
+      "ending_wealth_from_100": 166.79118663553646,
       "worst_month_pct": -7.834454728590378,
-      "annual_turnover_x": 1.0275136543647028,
+      "annual_turnover_x": 1.0187042877419425,
       "costed_10bp_turnover": true
     },
     "beta_matched_static_net": {
-      "months": 66,
-      "cagr_pct": 7.658027790856292,
-      "annual_vol_pct": 8.23597756047612,
-      "max_drawdown_pct": -8.794862052246732,
-      "sortino_0": 1.5856054461027294,
-      "calmar": 0.870738818342236,
-      "ending_wealth_from_100": 150.05667117777168,
-      "worst_month_pct": -7.03148758289267,
+      "months": 67,
+      "cagr_pct": 9.07127001855239,
+      "annual_vol_pct": 8.8056211474539,
+      "max_drawdown_pct": -8.853686831951768,
+      "sortino_0": 1.8799126239452184,
+      "calmar": 1.0245754328937178,
+      "ending_wealth_from_100": 162.3863672004504,
+      "worst_month_pct": -7.073565368940926,
       "annual_turnover_x": 0.0,
       "costed_10bp_turnover": true
     },
-    "dynamic_minus_static_cagr_pp": -0.08325570361977785,
-    "net_timing_mean_annualized_pp": -0.010812902643684489,
-    "net_timing_monthly_sharpe": -0.001082108316790685,
-    "net_timing_t_stat_naive": -0.008791089523583503,
+    "dynamic_minus_static_cagr_pp": 0.5240973434001983,
+    "net_timing_mean_annualized_pp": 0.5975624174555306,
+    "net_timing_monthly_sharpe": 0.053419714431858695,
+    "net_timing_t_stat_naive": 0.4372592075974493,
     "timing_effective_sample": {
-      "raw_n": 66,
-      "effective_n": 31.860638931005447,
-      "positive_acf_sum": 0.5357607727661033,
+      "raw_n": 67,
+      "effective_n": 29.519137461659035,
+      "positive_acf_sum": 0.6348570073739962,
       "acf_1_to_12": {
-        "1": -0.006547232772384684,
-        "2": 0.04721092215560877,
-        "3": 0.2722447340890945,
-        "4": 0.03481163386963281,
-        "5": 0.05272378988524286,
-        "6": -0.053528563713688686,
-        "7": -0.04076986987633222,
-        "8": 0.07702953172177919,
-        "9": -0.046663868147055476,
-        "10": 0.05174016104474527,
-        "11": -0.14340287985528535,
-        "12": -0.06083969595244539
+        "1": 0.07775855039184013,
+        "2": -0.0626601624170025,
+        "3": 0.21782999213135268,
+        "4": 0.08513149140071637,
+        "5": 0.03295777653095663,
+        "6": -0.08995454838941433,
+        "7": 0.17988824263159553,
+        "8": -0.012944872364676766,
+        "9": -0.048230130710740275,
+        "10": 0.04129095428753486,
+        "11": -0.11240481388495784,
+        "12": -0.03847153664858521
       },
       "method": "Bartlett-style positive-autocorrelation design effect; diagnostic only"
     },
-    "signal_weight_lag1_autocorrelation": 0.8424304155414385,
-    "dynamic_realised_turnover_x": 5.95595117558547,
-    "static_realised_turnover_x": 0.4548453109982271,
+    "signal_weight_lag1_autocorrelation": 0.8483068952809651,
+    "dynamic_realised_turnover_x": 5.995438353689399,
+    "static_realised_turnover_x": 0.4613697604935827,
     "placebo": {
       "method": "all non-zero circular shifts of exact target weights; mean exposure and target-path turnover are preserved by construction",
-      "unique_paths": 65,
-      "actual_percentile": 50.76923076923077,
-      "p05_excess_cagr_pp": -2.081284486144206,
-      "median_excess_cagr_pp": -0.0968740312329297,
-      "p95_excess_cagr_pp": 1.3804314759681218,
-      "max_excess_cagr_pp": 2.0562555316169684
+      "unique_paths": 66,
+      "actual_percentile": 63.63636363636363,
+      "p05_excess_cagr_pp": -2.7402172528475877,
+      "median_excess_cagr_pp": -0.055134451468930035,
+      "p95_excess_cagr_pp": 1.3926185954730608,
+      "max_excess_cagr_pp": 2.3759554819658524
     },
     "paired_moving_block_bootstrap": [
       {
         "block_months": 3,
         "draws": 5000,
-        "annualized_mean_timing_pp": -0.010812902643684489,
+        "annualized_mean_timing_pp": 0.5975624174555306,
         "ci95_pp": [
-          -2.5598304458130863,
-          2.057310428297868
+          -1.8528969177936976,
+          2.55020290532386
         ],
-        "probability_mean_gt_zero": 0.5264
+        "probability_mean_gt_zero": 0.7104
       },
       {
         "block_months": 6,
         "draws": 5000,
-        "annualized_mean_timing_pp": -0.010812902643684489,
+        "annualized_mean_timing_pp": 0.5975624174555306,
         "ci95_pp": [
-          -3.1460709789173107,
-          2.0737398762902544
+          -1.8557285224589353,
+          2.3180606534808534
         ],
-        "probability_mean_gt_zero": 0.5472
+        "probability_mean_gt_zero": 0.7458
       },
       {
         "block_months": 12,
         "draws": 5000,
-        "annualized_mean_timing_pp": -0.010812902643684489,
+        "annualized_mean_timing_pp": 0.5975624174555306,
         "ci95_pp": [
-          -3.1992817567519722,
-          2.0067976397564045
+          -1.6730625872356308,
+          2.1278588430632652
         ],
-        "probability_mean_gt_zero": 0.5302
+        "probability_mean_gt_zero": 0.7432
       }
     ]
   },
@@ -105,21 +105,21 @@
     "draws": 5000,
     "seed": 20260913,
     "observed_signal": {
-      "mean": -0.130948190747406,
-      "sd": 0.6847017324701203,
-      "lag1_phi_ols": 0.7706153914058225
+      "mean": -0.1460824451183225,
+      "sd": 0.6906947528560583,
+      "lag1_phi_ols": 0.7723747790401994
     },
     "surrogate_diagnostics": {
-      "median_mean_equity_pct": 54.06503945134147,
-      "median_lag1_acf": 0.7301580848933082
+      "median_mean_equity_pct": 54.60679760683723,
+      "median_lag1_acf": 0.7327857366912571
     },
-    "actual_excess_cagr_pp": -0.08325570361977785,
-    "actual_timing_residual_monthly_sharpe": -0.001082108316790685,
-    "actual_excess_cagr_percentile": 52.8,
-    "actual_timing_sharpe_percentile": 54.5,
-    "p05_excess_cagr_pp": -1.8470608264747423,
-    "median_excess_cagr_pp": -0.15627377065913217,
-    "p95_excess_cagr_pp": 1.5394443472156463,
+    "actual_excess_cagr_pp": 0.5240973434001983,
+    "actual_timing_residual_monthly_sharpe": 0.053419714431858695,
+    "actual_excess_cagr_percentile": 74.52,
+    "actual_timing_sharpe_percentile": 73.12,
+    "p05_excess_cagr_pp": -1.961758317765544,
+    "median_excess_cagr_pp": -0.2072686967916515,
+    "p95_excess_cagr_pp": 1.6324396858610792,
     "interpretation": "Tests whether the specific valuation signal beats generic persistent mean-reverting signals with similar first-order structure; it is a model null, not a market forecast."
   },
   "multiple_testing_and_overfit": {
@@ -127,43 +127,42 @@
     "return_series": "exposure-matched timing residual (dynamic net return minus same-mean-equity static net return)",
     "trial_count": 24,
     "broader_logged_research_variants": 547,
-    "variant_months": 66,
-    "monthly_sharpe_mean_across_trials": -0.007064451003751353,
-    "monthly_sharpe_std_across_trials": 0.006542871174614742,
-    "expected_max_monthly_sharpe_under_selection": 0.005888949437173602,
+    "variant_months": 67,
+    "monthly_sharpe_mean_across_trials": 0.047741795379582175,
+    "monthly_sharpe_std_across_trials": 0.0062089484557667106,
+    "expected_max_monthly_sharpe_under_selection": 0.06003410459952407,
     "live_variant": {
       "key": "k=1.35|zc=2.5",
-      "monthly_sharpe": -0.001082108316790685,
-      "benchmark_expected_max_monthly_sharpe": 0.005888949437173602,
-      "probability": 0.4775756111790512,
-      "z": -0.05623923906534556,
-      "skew": -1.2103661761867284,
-      "raw_kurtosis": 9.132526744717193,
+      "monthly_sharpe": 0.053419714431858695,
+      "benchmark_expected_max_monthly_sharpe": 0.06003410459952407,
+      "probability": 0.4787520392368748,
+      "z": -0.053285945104642976,
+      "skew": -0.20652844484791696,
+      "raw_kurtosis": 9.28975656614652,
       "moment_source": "selected exposure-matched timing-residual series"
     },
     "best_observed_variant": {
       "key": "k=1.50|zc=4.0",
-      "monthly_sharpe": 0.0015759817228639301,
-      "benchmark_expected_max_monthly_sharpe": 0.005888949437173602,
-      "probability": 0.48614317452586175,
-      "z": -0.034740897570166754,
-      "skew": -1.143002238877352,
-      "raw_kurtosis": 8.759032778886255,
+      "monthly_sharpe": 0.05566932732733666,
+      "benchmark_expected_max_monthly_sharpe": 0.06003410459952407,
+      "probability": 0.4859643468313073,
+      "z": -0.035189426222760105,
+      "skew": -0.16520421865095888,
+      "raw_kurtosis": 9.026367011331992,
       "moment_source": "selected exposure-matched timing-residual series"
     },
     "cscv": {
       "slices": 8,
       "splits": 70,
-      "pbo": 0.7,
+      "pbo": 0.7142857142857143,
       "median_oos_rank_logit": -1.6582280766035322,
       "in_sample_winner_counts": {
-        "k=1.50|zc=4.0": 38,
-        "k=1.35|zc=4.0": 2,
-        "k=1.15|zc=4.0": 3,
-        "k=1.50|zc=2.5": 4,
+        "k=1.50|zc=4.0": 43,
+        "k=1.35|zc=4.0": 1,
+        "k=1.50|zc=2.5": 1,
         "k=0.60|zc=4.0": 19,
-        "k=0.80|zc=4.0": 1,
-        "k=0.60|zc=2.5": 3
+        "k=0.60|zc=2.5": 3,
+        "k=0.80|zc=4.0": 3
       }
     },
     "warning": "DSR/PBO use only the exact 24-member common-sample valuation-curve family. Broader logged trials have different samples/objectives and are disclosed, not falsely pooled. DSR and PBO now test timing residuals, not total equity-beta returns."
@@ -172,50 +171,50 @@
     "target_sharpe_difference": 0.2,
     "independent_observations_for_95pct_signal_to_noise": 96.03647051735311,
     "independent_observations_for_95pct_two_sided_80pct_power": 196.22199335872716,
-    "observed_weight_lag1_rho": 0.8424304155414385,
-    "ar1_design_effect": 11.69280493994049,
-    "approx_calendar_months_95pct": 1123,
-    "approx_calendar_years_95pct": 93.57797640664631,
-    "approx_calendar_months_80pct_power": 2295,
-    "approx_calendar_years_80pct_power": 191.1987911058246,
+    "observed_weight_lag1_rho": 0.8483068952809651,
+    "ar1_design_effect": 12.184514903985841,
+    "approx_calendar_months_95pct": 1171,
+    "approx_calendar_years_95pct": 97.51315052874048,
+    "approx_calendar_months_80pct_power": 2391,
+    "approx_calendar_years_80pct_power": 199.23915021410184,
     "warning": "Heuristic illustrating persistence cost; not a substitute for a full power model."
   },
   "lens_redundancy": {
-    "months": 67,
+    "months": 68,
     "correlation_matrix": {
       "pe": {
         "pe": 1.0,
-        "pb_profitability_adjusted": 0.8939009043593041,
-        "earnings_yield_minus_gsec": 0.483690611854225,
-        "dividend_yield": 0.7962322784925314
+        "pb_profitability_adjusted": 0.8930059478834197,
+        "earnings_yield_minus_gsec": 0.47642044243107107,
+        "dividend_yield": 0.7955491100343277
       },
       "pb_profitability_adjusted": {
-        "pe": 0.8939009043593041,
+        "pe": 0.8930059478834197,
         "pb_profitability_adjusted": 1.0,
-        "earnings_yield_minus_gsec": 0.6390492068177467,
-        "dividend_yield": 0.8254329428120096
+        "earnings_yield_minus_gsec": 0.6228086393655211,
+        "dividend_yield": 0.8210877683842114
       },
       "earnings_yield_minus_gsec": {
-        "pe": 0.483690611854225,
-        "pb_profitability_adjusted": 0.6390492068177467,
+        "pe": 0.47642044243107107,
+        "pb_profitability_adjusted": 0.6228086393655211,
         "earnings_yield_minus_gsec": 1.0,
-        "dividend_yield": 0.49282079608622
+        "dividend_yield": 0.48996468213695166
       },
       "dividend_yield": {
-        "pe": 0.7962322784925314,
-        "pb_profitability_adjusted": 0.8254329428120096,
-        "earnings_yield_minus_gsec": 0.49282079608622,
+        "pe": 0.7955491100343277,
+        "pb_profitability_adjusted": 0.8210877683842114,
+        "earnings_yield_minus_gsec": 0.48996468213695166,
         "dividend_yield": 1.0
       }
     },
     "eigenvalues": [
-      0.0822763745755666,
-      0.21765118931790847,
-      0.6050895059923698,
-      3.0949829301141554
+      0.08669883235467676,
+      0.22040548608446214,
+      0.6127305716457057,
+      3.0801651099151552
     ],
-    "effective_independent_lenses": 1.6001289559951102,
-    "max_absolute_pairwise_correlation": 0.8939009043593041,
+    "effective_independent_lenses": 1.613073781756862,
+    "max_absolute_pairwise_correlation": 0.8930059478834197,
     "interpretation": "Displayed lenses are correlated; participation ratio estimates effective independent dimensions."
   },
   "fair_pe_reference_sensitivity": {
@@ -226,40 +225,40 @@
     "status": "complete",
     "common_window_methods": {
       "fixed_reference_live_curve": {
-        "months": 30,
-        "cagr_pct": 5.03359051870389,
+        "months": 31,
+        "cagr_pct": 9.428427021876074,
         "max_drawdown_pct": -9.732443154996883,
-        "annual_vol_pct": 10.32136760358707,
-        "annual_turnover_x": 0.9559129173964171,
+        "annual_vol_pct": 12.300463836056727,
+        "annual_turnover_x": 0.9403623761012789,
         "first_signal": "2024-04",
-        "last_signal": "2026-09"
+        "last_signal": "2026-10"
       },
       "fixed_reference_yield_lag_2m": {
-        "months": 30,
-        "cagr_pct": 4.915765939194872,
+        "months": 31,
+        "cagr_pct": 9.523996186914484,
         "max_drawdown_pct": -10.023339665429498,
-        "annual_vol_pct": 10.36477509227873,
-        "annual_turnover_x": 1.029548974313655,
+        "annual_vol_pct": 12.540919310277223,
+        "annual_turnover_x": 1.0015274849048763,
         "first_signal": "2024-04",
-        "last_signal": "2026-09"
+        "last_signal": "2026-10"
       },
       "rolling_36m_equal_lenses": {
-        "months": 30,
-        "cagr_pct": 4.9322638250311135,
+        "months": 31,
+        "cagr_pct": 9.777372643209127,
         "max_drawdown_pct": -9.995520043536033,
-        "annual_vol_pct": 11.080970747255767,
-        "annual_turnover_x": 1.3606861240997623,
+        "annual_vol_pct": 13.338266129467929,
+        "annual_turnover_x": 1.3317764701235593,
         "first_signal": "2024-04",
-        "last_signal": "2026-09"
+        "last_signal": "2026-10"
       },
       "expanding_equal_lenses": {
-        "months": 30,
-        "cagr_pct": 4.419798860528279,
+        "months": 31,
+        "cagr_pct": 9.21512946088081,
         "max_drawdown_pct": -10.785137864054162,
-        "annual_vol_pct": 11.33091148090167,
-        "annual_turnover_x": 1.2079197605960093,
+        "annual_vol_pct": 13.512527820563792,
+        "annual_turnover_x": 1.178602625093253,
         "first_signal": "2024-04",
-        "last_signal": "2026-09"
+        "last_signal": "2026-10"
       }
     },
     "warning": "Rolling/expanding use prior observations but were designed retrospectively; no untouched OOS claim."
@@ -364,7 +363,7 @@
     "automatic_parameter_change": false
   },
   "gate_matrix": {
-    "exposure_matched_timing_edge_positive": false,
+    "exposure_matched_timing_edge_positive": true,
     "circular_shift_placebo_95th_percentile": false,
     "ar1_surrogate_placebo_95th_percentile": false,
     "paired_block_bootstrap_all_lower_bounds_above_zero": false,
@@ -378,8 +377,8 @@
     "hash_algorithm": "sha256",
     "files": {
       "model.js": "ccd60e5aeaef75e6dee7f84de5410f689dadada23f2ee619bf420d57a6748358",
-      "data/retrospective.json": "8307eacfc923e251d47f5bed43b3df40551fe8a2bc6d9e402809d7ee5eb7aa3c",
-      "data/latest.json": "3112d5d7f1a5cc83b2524d83bc785c53207c055c5c3166a21f5dd81028fa7217",
+      "data/retrospective.json": "a703872c8e670e86fd4b87f9c374400c003c49cf59f05179e53538a1823fa09f",
+      "data/latest.json": "2c7e84cf11d46e713146d20b6b76b32e9a3417bcdd22591eeb62c9297c82f226",
       "validation_policy.json": "e8aa03b832a9f02b522cf902ed622b1ce153f1f2678ba1a3a9bac28df80c678d",
       "robust_evaluation_policy.json": "de75f801957322d0a5e707d42eace524e5fc08548f0e17bc2728a1cf549f5023",
       "research_trial_registry.json": "bff324fd6d0c3be24ac22e87768c4923f12b7069bcb9866858a67f43a033d85b",

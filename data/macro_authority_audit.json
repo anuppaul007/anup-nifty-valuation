@@ -3,8 +3,8 @@
   "status": "complete",
   "model_version": "3.13-reliability-1",
   "current_snapshot": {
-    "generated_at": "2026-12-03T15:55:43+00:00",
-    "macro_score": 0.12996101567970106,
+    "generated_at": "2026-12-12T06:36:07+00:00",
+    "macro_score": -0.11114416778604118,
     "macro_context_eligible": false,
     "live_macro_adjustment_pp": 0.0,
     "shadow_macro_adjustment_pp": null,

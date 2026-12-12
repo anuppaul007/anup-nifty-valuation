@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "generated_on": "2026-12-03",
+  "generated_on": "2026-12-12",
   "basis": {
     "rebalancing": "monthly using backtest_monthly_2000.csv",
     "taxes_loads_slippage": "excluded",
@@ -12,10 +12,10 @@
   "strategy": {
     "start_value_inr": 10000000.0,
     "start_date": "2000-01-01",
-    "end_date": "2026-12-03",
-    "ending_value_inr": 423807684.1841784,
-    "multiple_x": 42.380768418417844,
-    "cagr_pct": 14.931871067668666,
+    "end_date": "2026-12-11",
+    "ending_value_inr": 424590418.57402647,
+    "multiple_x": 42.459041857402646,
+    "cagr_pct": 14.926739398889222,
     "months_used": 324,
     "source_month_counts": {
       "equity_fund": 249,
@@ -27,20 +27,20 @@
       "scheme_code": 101349,
       "name": "ICICI Prudential Nifty 50 Index Fund - Regular Plan - Cumulative",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-02"
+      "nav_last_date": "2026-12-10"
     },
     "debt_fund": {
       "scheme_code": 101758,
       "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-02"
+      "nav_last_date": "2026-12-10"
     },
     "strict_actual_funds": {
       "start_month": "2006-04",
       "months": 249,
-      "ending_value_inr": 119333482.03256528,
-      "multiple_x": 11.933348203256529,
-      "cagr_pct": 12.74310240726113
+      "ending_value_inr": 119553880.16061482,
+      "multiple_x": 11.955388016061482,
+      "cagr_pct": 12.738842396337269
     },
     "timeline": [
       {
@@ -2953,11 +2953,11 @@
       {
         "month": "2026-12",
         "equity_weight_pct": 73.0,
-        "equity_return_pct": -0.8626243975631609,
-        "debt_return_pct": -0.00974459870813904,
+        "equity_return_pct": -0.6752398221561151,
+        "debt_return_pct": 0.16333803548889136,
         "equity_source": "ICICI Pru Nifty 50 Index Fund Regular Growth",
         "debt_source": "ICICI Pru Short Term Fund Regular Growth",
-        "end_value": 423807684.1841784
+        "end_value": 424590418.57402647
       }
     ]
   },
@@ -2969,10 +2969,10 @@
         "name": "Anup monthly allocation methodology (reconstructed)",
         "scheme_code": null,
         "start_date": "2000-01-01",
-        "end_date": "2026-12-03",
-        "cagr_pct": 14.931871067668666,
-        "value_of_1cr_inr": 423807684.1841784,
-        "multiple_x": 42.380768418417844,
+        "end_date": "2026-12-11",
+        "cagr_pct": 14.926739398889222,
+        "value_of_1cr_inr": 424590418.57402647,
+        "multiple_x": 42.459041857402646,
         "is_methodology": true,
         "rank": 1
       }
@@ -2987,18 +2987,9 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "HDFC Large Cap Fund",
-        "selected": "HDFC Focused Large-Cap Fund-Growth",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
         "query": "Nippon India Growth Fund",
         "selected": "Nippon India Multi Asset Allocation Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "SBI Long Term Equity Fund",
-        "error": "no regular-growth match"
       },
       {
         "query": "HDFC Flexi Cap Fund",
@@ -3011,22 +3002,29 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HDFC ELSS Tax saver",
-        "selected": "HDFC ELSS - Tax Saver Fund - Regular Plan - Growth Option",
+        "query": "SBI Contra Fund",
+        "selected": "SBI CONTRA FUND - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
+        "query": "SBI Long Term Equity Fund",
+        "error": "no regular-growth match"
+      },
+      {
         "query": "Nippon India Vision Fund",
-        "selected": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - GROWTH Option",
-        "error": "no NAV close enough to Jan-2000"
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
+      },
+      {
+        "query": "Tata Large & Mid Cap Fund",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
       },
       {
         "query": "Aditya Birla Sun Life Tax Relief 96",
         "error": "no regular-growth match"
       },
       {
-        "query": "SBI Contra Fund",
-        "selected": "SBI CONTRA FUND - Regular Plan - Growth",
+        "query": "DSP Flexi Cap Fund",
+        "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3034,7 +3032,25 @@
         "error": "no regular-growth match"
       },
       {
+        "query": "Tata ELSS Tax Saver Fund",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
+      },
+      {
         "query": "ICICI Prudential Multicap Fund",
+        "error": "no regular-growth match"
+      },
+      {
+        "query": "LIC MF Large & Mid Cap Fund",
+        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "HDFC Large Cap Fund",
+        "selected": "HDFC Focused Large-Cap Fund-Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "JM Flexicap Fund",
         "error": "no regular-growth match"
       },
       {
@@ -3043,21 +3059,16 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "Tata ELSS Tax Saver Fund",
-        "selected": "Tata ELSS - Tax Saver Fund - Regular Plan - Growth Option",
+        "query": "HSBC Value Fund",
+        "selected": "HSBC Value Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "JM Flexicap Fund",
-        "error": "no regular-growth match"
+        "query": "Canara Robeco ELSS Tax Saver",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
       },
       {
-        "query": "Tata Large & Mid Cap Fund",
-        "selected": "Tata Large & Mid Cap Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "Taurus Starshare",
+        "query": "UTI Mastershare Unit Scheme",
         "error": "no regular-growth match"
       },
       {
@@ -3065,27 +3076,12 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Canara Robeco ELSS Tax Saver",
-        "selected": "Canara Robeco ELSS - Tax Saver Fund - Regular Plan - GROWTH OPTION",
-        "error": "no NAV close enough to Jan-2000"
+        "query": "Taurus Starshare",
+        "error": "no regular-growth match"
       },
       {
-        "query": "DSP Flexi Cap Fund",
-        "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "HSBC Value Fund",
-        "selected": "HSBC Value Fund - Regular Plan - Growth",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "UTI Mastershare Unit Scheme",
-        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
-      },
-      {
-        "query": "LIC MF Large & Mid Cap Fund",
-        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
+        "query": "HDFC ELSS Tax saver",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/101979: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=45)"
       }
     ],
     "warning": "Screened surviving-fund cohort, not a complete Jan-2000 universe; survivorship and selection bias apply."
