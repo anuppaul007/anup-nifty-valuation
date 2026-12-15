@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T10:51:27+00:00",
-  "source_commit": "8d1d0110fb8f9fb7f076e77ef18a322051622341",
+  "checked_at": "2026-12-15T19:33:26+00:00",
+  "source_commit": "0ecdbc3ce76bc5335e69c551511b173ad5416c5f",
   "packet_generated_at": "2026-12-12T06:36:07+00:00",
   "status": "attention_required",
   "checks": [
     {
       "name": "packet_freshness",
       "ok": false,
-      "detail": "Packet age 76.26 hours; maximum 72 hours"
+      "detail": "Packet age 84.96 hours; maximum 72 hours"
     },
     {
       "name": "published_bytes",
