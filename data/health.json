@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T20:55:44+00:00",
-  "source_commit": "f6e3d4c3b22802f9febbad4684acbc95539c9bd6",
+  "checked_at": "2026-12-15T10:51:27+00:00",
+  "source_commit": "8d1d0110fb8f9fb7f076e77ef18a322051622341",
   "packet_generated_at": "2026-12-12T06:36:07+00:00",
-  "status": "healthy",
+  "status": "attention_required",
   "checks": [
     {
       "name": "packet_freshness",
-      "ok": true,
-      "detail": "Packet age 62.33 hours; maximum 72 hours"
+      "ok": false,
+      "detail": "Packet age 76.26 hours; maximum 72 hours"
     },
     {
       "name": "published_bytes",
@@ -17,13 +17,13 @@
     },
     {
       "name": "refresh_workflow",
-      "ok": true,
-      "detail": "Latest completed refresh: success \u00b7 https://github.com/anuppaul007/anup-nifty-valuation/actions/runs/48942284487"
+      "ok": false,
+      "detail": "Latest completed refresh: failure \u00b7 https://github.com/anuppaul007/anup-nifty-valuation/actions/runs/49522869621"
     },
     {
       "name": "allocation_inputs",
-      "ok": true,
-      "detail": "Defined input gates passed"
+      "ok": false,
+      "detail": "earnings-cycle history is incomplete or stale"
     }
   ],
   "scope": "Operational checks only; not investment validation. A delayed watchdog can also miss failures; the website checks this status age."
