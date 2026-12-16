@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "model_version": "multiasset-research-v1",
-  "generated_at": "2026-12-16T06:38:52+00:00",
+  "generated_at": "2026-12-16T21:49:08+00:00",
   "status": "withheld",
-  "source_latest_generated_at": "2026-12-16T06:38:20+00:00",
+  "source_latest_generated_at": "2026-12-16T21:48:35+00:00",
   "error": "RuntimeError: macro factor unavailable: usd_3m_pct",
   "core_allocation": null,
   "btc": null
