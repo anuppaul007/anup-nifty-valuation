@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T21:05:55+00:00",
-  "source_commit": "41e95c55614723d844141fc743d95def07ecdce5",
-  "packet_generated_at": "2026-12-16T06:38:20+00:00",
+  "checked_at": "2026-12-16T21:48:54+00:00",
+  "source_commit": "4b2c1f7d00ebda44792115f39b0aa2519c340c0c",
+  "packet_generated_at": "2026-12-16T21:48:35+00:00",
   "status": "healthy",
   "checks": [
     {
       "name": "packet_freshness",
       "ok": true,
-      "detail": "Packet age 14.46 hours; maximum 72 hours"
+      "detail": "Packet age 0.01 hours; maximum 72 hours"
     },
     {
       "name": "published_bytes",
       "ok": true,
-      "detail": "Pinned commit API, raw source and checkout bytes match: 261071c99b0b31b0d7ff6ead36d5c85f1caae814b128a356c366d641e9f9431b"
+      "detail": "Pinned commit API, raw source and checkout bytes match: 5c08a7af84c60e7c979be0d7ad3231cbd8d09a0067804bc7f2d97a80505902c4"
     },
     {
       "name": "refresh_workflow",
       "ok": true,
-      "detail": "Latest completed refresh: success \u00b7 https://github.com/anuppaul007/anup-nifty-valuation/actions/runs/49736358964"
+      "detail": "Latest completed refresh: success \u00b7 https://github.com/anuppaul007/anup-nifty-valuation/actions/runs/49912957412"
     },
     {
       "name": "allocation_inputs",
