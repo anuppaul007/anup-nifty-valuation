@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T21:56:58+00:00",
+  "updated_at": "2026-12-17T18:30:19+00:00",
   "archive_started_at": "2026-09-12T08:36:13+00:00",
-  "snapshot_count": 106,
+  "snapshot_count": 107,
   "decision_count": 4,
   "current_model": "be6a38e4534efa11dba466aa3fd99e59af41a41819fd1455e73abb96f140e4bf",
   "model_first_seen_at": "2026-09-15T11:46:42+00:00",
-  "latest_snapshot_id": "fab9e92b1fd71031f9822b8430aa5b6f83e54a8a4120050d3cb72e096d516e8b",
+  "latest_snapshot_id": "71942066d50ff8b4df7c767cb423e5e13797d0d7249ee882f6cb5647a4532fae",
   "original_release_vintages_verified": false,
   "historical_full_model_backtest_validated": false,
   "policy": {
