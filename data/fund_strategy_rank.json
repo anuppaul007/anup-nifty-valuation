@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "generated_on": "2026-12-16",
+  "generated_on": "2026-12-17",
   "basis": {
     "rebalancing": "monthly using backtest_monthly_2000.csv",
     "taxes_loads_slippage": "excluded",
@@ -12,10 +12,10 @@
   "strategy": {
     "start_value_inr": 10000000.0,
     "start_date": "2000-01-01",
-    "end_date": "2026-12-16",
-    "ending_value_inr": 426981796.78519934,
-    "multiple_x": 42.698179678519935,
-    "cagr_pct": 14.94256508114271,
+    "end_date": "2026-12-17",
+    "ending_value_inr": 424167909.7833596,
+    "multiple_x": 42.41679097833596,
+    "cagr_pct": 14.912753653680388,
     "months_used": 324,
     "source_month_counts": {
       "equity_fund": 249,
@@ -27,7 +27,7 @@
       "scheme_code": 101349,
       "name": "ICICI Prudential Nifty 50 Index Fund - Regular Plan - Cumulative",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-15"
+      "nav_last_date": "2026-12-16"
     },
     "debt_fund": {
       "scheme_code": 101758,
@@ -38,9 +38,9 @@
     "strict_actual_funds": {
       "start_month": "2006-04",
       "months": 249,
-      "ending_value_inr": 120227231.54013357,
-      "multiple_x": 12.022723154013356,
-      "cagr_pct": 12.758696024940441
+      "ending_value_inr": 119434912.41401365,
+      "multiple_x": 11.943491241401365,
+      "cagr_pct": 12.722700974905532
     },
     "timeline": [
       {
@@ -2953,11 +2953,11 @@
       {
         "month": "2026-12",
         "equity_weight_pct": 73.0,
-        "equity_return_pct": 0.018860383250585144,
+        "equity_return_pct": -0.8849139414047857,
         "debt_return_pct": 0.36333432326081105,
         "equity_source": "ICICI Pru Nifty 50 Index Fund Regular Growth",
         "debt_source": "ICICI Pru Short Term Fund Regular Growth",
-        "end_value": 426981796.78519934
+        "end_value": 424167909.7833596
       }
     ]
   },
@@ -2969,21 +2969,21 @@
         "name": "Anup monthly allocation methodology (reconstructed)",
         "scheme_code": null,
         "start_date": "2000-01-01",
-        "end_date": "2026-12-16",
-        "cagr_pct": 14.94256508114271,
-        "value_of_1cr_inr": 426981796.78519934,
-        "multiple_x": 42.698179678519935,
+        "end_date": "2026-12-17",
+        "cagr_pct": 14.912753653680388,
+        "value_of_1cr_inr": 424167909.7833596,
+        "multiple_x": 42.41679097833596,
         "is_methodology": true,
         "rank": 1
       }
     ],
     "errors": [
       {
-        "query": "Franklin India Bluechip Fund",
+        "query": "Franklin India Prima Fund",
         "error": "no regular-growth match"
       },
       {
-        "query": "Franklin India Prima Fund",
+        "query": "Franklin India Bluechip Fund",
         "error": "no regular-growth match"
       },
       {
@@ -2993,7 +2993,7 @@
       },
       {
         "query": "Nippon India Growth Fund",
-        "selected": "Nippon India Fixed Horizon Fund - XXV - Series 15 - Growth Option",
+        "selected": "Nippon India Multi Asset Allocation Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3001,13 +3001,13 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Franklin India Flexi Cap Fund",
-        "selected": "Franklin India Flexi Cap Fund - Regular Plan - Growth",
+        "query": "HDFC Flexi Cap Fund",
+        "selected": "HDFC Flexi Cap Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HDFC Flexi Cap Fund",
-        "selected": "HDFC Flexi Cap Fund - Regular Plan - Growth Option",
+        "query": "Franklin India Flexi Cap Fund",
+        "selected": "Franklin India Flexi Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3064,13 +3064,13 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "Canara Robeco ELSS Tax Saver",
-        "selected": "Canara Robeco ELSS - Tax Saver Fund - Regular Plan - GROWTH OPTION",
+        "query": "HSBC Value Fund",
+        "selected": "HSBC Value Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HSBC Value Fund",
-        "selected": "HSBC Value Fund - Regular Plan - Growth",
+        "query": "Canara Robeco ELSS Tax Saver",
+        "selected": "Canara Robeco ELSS - Tax Saver Fund - Regular Plan - GROWTH OPTION",
         "error": "no NAV close enough to Jan-2000"
       },
       {
