@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "generated_on": "2026-12-17",
+  "generated_on": "2026-12-18",
   "basis": {
     "rebalancing": "monthly using backtest_monthly_2000.csv",
     "taxes_loads_slippage": "excluded",
@@ -12,10 +12,10 @@
   "strategy": {
     "start_value_inr": 10000000.0,
     "start_date": "2000-01-01",
-    "end_date": "2026-12-17",
-    "ending_value_inr": 424167909.7833596,
-    "multiple_x": 42.41679097833596,
-    "cagr_pct": 14.912753653680388,
+    "end_date": "2026-12-18",
+    "ending_value_inr": 424065630.28517747,
+    "multiple_x": 42.406563028517745,
+    "cagr_pct": 14.910103917952956,
     "months_used": 324,
     "source_month_counts": {
       "equity_fund": 249,
@@ -27,20 +27,20 @@
       "scheme_code": 101349,
       "name": "ICICI Prudential Nifty 50 Index Fund - Regular Plan - Cumulative",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-16"
+      "nav_last_date": "2026-12-17"
     },
     "debt_fund": {
       "scheme_code": 101758,
       "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-16"
+      "nav_last_date": "2026-12-17"
     },
     "strict_actual_funds": {
       "start_month": "2006-04",
       "months": 249,
-      "ending_value_inr": 119434912.41401365,
-      "multiple_x": 11.943491241401365,
-      "cagr_pct": 12.722700974905532
+      "ending_value_inr": 119406113.10452943,
+      "multiple_x": 11.940611310452942,
+      "cagr_pct": 12.71960405485233
     },
     "timeline": [
       {
@@ -2953,11 +2953,11 @@
       {
         "month": "2026-12",
         "equity_weight_pct": 73.0,
-        "equity_return_pct": -0.8849139414047857,
-        "debt_return_pct": 0.36333432326081105,
+        "equity_return_pct": -0.9108993583278435,
+        "debt_return_pct": 0.3447731828643441,
         "equity_source": "ICICI Pru Nifty 50 Index Fund Regular Growth",
         "debt_source": "ICICI Pru Short Term Fund Regular Growth",
-        "end_value": 424167909.7833596
+        "end_value": 424065630.28517747
       }
     ]
   },
@@ -2969,10 +2969,10 @@
         "name": "Anup monthly allocation methodology (reconstructed)",
         "scheme_code": null,
         "start_date": "2000-01-01",
-        "end_date": "2026-12-17",
-        "cagr_pct": 14.912753653680388,
-        "value_of_1cr_inr": 424167909.7833596,
-        "multiple_x": 42.41679097833596,
+        "end_date": "2026-12-18",
+        "cagr_pct": 14.910103917952956,
+        "value_of_1cr_inr": 424065630.28517747,
+        "multiple_x": 42.406563028517745,
         "is_methodology": true,
         "rank": 1
       }
@@ -2992,13 +2992,9 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "Nippon India Growth Fund",
-        "selected": "Nippon India Multi Asset Allocation Fund - Regular Plan - Growth Option",
+        "query": "HDFC ELSS Tax saver",
+        "selected": "HDFC ELSS - Tax Saver Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "SBI Long Term Equity Fund",
-        "error": "no regular-growth match"
       },
       {
         "query": "HDFC Flexi Cap Fund",
@@ -3011,9 +3007,13 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HDFC ELSS Tax saver",
-        "selected": "HDFC ELSS - Tax Saver Fund - Regular Plan - Growth Option",
+        "query": "Nippon India Growth Fund",
+        "selected": "Nippon India Growth Mid Cap Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "SBI Long Term Equity Fund",
+        "error": "no regular-growth match"
       },
       {
         "query": "Nippon India Vision Fund",
@@ -3021,13 +3021,13 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "Aditya Birla Sun Life Tax Relief 96",
-        "error": "no regular-growth match"
-      },
-      {
         "query": "SBI Contra Fund",
         "selected": "SBI CONTRA FUND - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "Aditya Birla Sun Life Tax Relief 96",
+        "error": "no regular-growth match"
       },
       {
         "query": "Kotak Bluechip Fund",
@@ -3038,17 +3038,22 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Tata Mid Cap Growth Fund",
-        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
         "query": "UTI Mastershare Unit Scheme",
         "error": "no regular-growth match"
       },
       {
+        "query": "Tata ELSS Tax Saver Fund",
+        "selected": "Tata ELSS - Tax Saver Fund - Regular Plan - Growth Option",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
         "query": "JM Flexicap Fund",
         "error": "no regular-growth match"
+      },
+      {
+        "query": "Tata Mid Cap Growth Fund",
+        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
+        "error": "no NAV close enough to Jan-2000"
       },
       {
         "query": "Sundaram Diversified Equity",
@@ -3059,13 +3064,8 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Tata ELSS Tax Saver Fund",
-        "selected": "Tata ELSS - Tax Saver Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "HSBC Value Fund",
-        "selected": "HSBC Value Fund - Regular Plan - Growth",
+        "query": "LIC MF Large & Mid Cap Fund",
+        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3079,13 +3079,13 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "LIC MF Large & Mid Cap Fund",
-        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
+        "query": "DSP Flexi Cap Fund",
+        "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "DSP Flexi Cap Fund",
-        "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
+        "query": "HSBC Value Fund",
+        "selected": "HSBC Value Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       }
     ],
