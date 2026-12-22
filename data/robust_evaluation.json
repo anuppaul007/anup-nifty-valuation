@@ -107,17 +107,17 @@
     "observed_signal": {
       "mean": -0.1460824451183225,
       "sd": 0.6906947528560583,
-      "lag1_phi_ols": 0.7723747790401991
+      "lag1_phi_ols": 0.7723747790401994
     },
     "surrogate_diagnostics": {
-      "median_mean_equity_pct": 54.60679760683722,
+      "median_mean_equity_pct": 54.60679760683723,
       "median_lag1_acf": 0.7327857366912571
     },
     "actual_excess_cagr_pp": 0.5240973434001983,
     "actual_timing_residual_monthly_sharpe": 0.053419714431858695,
     "actual_excess_cagr_percentile": 74.52,
     "actual_timing_sharpe_percentile": 73.12,
-    "p05_excess_cagr_pp": -1.961758317765545,
+    "p05_excess_cagr_pp": -1.961758317765544,
     "median_excess_cagr_pp": -0.2072686967916515,
     "p95_excess_cagr_pp": 1.6324396858610792,
     "interpretation": "Tests whether the specific valuation signal beats generic persistent mean-reverting signals with similar first-order structure; it is a model null, not a market forecast."
@@ -208,12 +208,12 @@
       }
     },
     "eigenvalues": [
-      0.08669883235467657,
-      0.22040548608446206,
-      0.6127305716457053,
-      3.0801651099151557
+      0.08669883235467676,
+      0.22040548608446214,
+      0.6127305716457057,
+      3.0801651099151552
     ],
-    "effective_independent_lenses": 1.6130737817568612,
+    "effective_independent_lenses": 1.613073781756862,
     "max_absolute_pairwise_correlation": 0.8930059478834197,
     "interpretation": "Displayed lenses are correlated; participation ratio estimates effective independent dimensions."
   },
@@ -378,7 +378,7 @@
     "files": {
       "model.js": "ccd60e5aeaef75e6dee7f84de5410f689dadada23f2ee619bf420d57a6748358",
       "data/retrospective.json": "a703872c8e670e86fd4b87f9c374400c003c49cf59f05179e53538a1823fa09f",
-      "data/latest.json": "75230bebb26a0640c36e1cee8b0dcc2619389ff2fdfc81d2f4c99fa4940150c3",
+      "data/latest.json": "0b555fb5528a3dce70b6b519ea53b8691ee2edb50351562d892224be555edbdc",
       "validation_policy.json": "e8aa03b832a9f02b522cf902ed622b1ce153f1f2678ba1a3a9bac28df80c678d",
       "robust_evaluation_policy.json": "de75f801957322d0a5e707d42eace524e5fc08548f0e17bc2728a1cf549f5023",
       "research_trial_registry.json": "bff324fd6d0c3be24ac22e87768c4923f12b7069bcb9866858a67f43a033d85b",
