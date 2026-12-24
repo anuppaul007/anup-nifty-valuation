@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "generated_on": "2026-12-22",
+  "generated_on": "2026-12-24",
   "basis": {
     "rebalancing": "monthly using backtest_monthly_2000.csv",
     "taxes_loads_slippage": "excluded",
@@ -12,10 +12,10 @@
   "strategy": {
     "start_value_inr": 10000000.0,
     "start_date": "2000-01-01",
-    "end_date": "2026-12-22",
-    "ending_value_inr": 422834691.28446215,
-    "multiple_x": 42.283469128446214,
-    "cagr_pct": 14.89123774550951,
+    "end_date": "2026-12-24",
+    "ending_value_inr": 422390366.8184927,
+    "multiple_x": 42.23903668184927,
+    "cagr_pct": 14.883523729105907,
     "months_used": 324,
     "source_month_counts": {
       "equity_fund": 249,
@@ -27,20 +27,20 @@
       "scheme_code": 101349,
       "name": "ICICI Prudential Nifty 50 Index Fund - Regular Plan - Cumulative",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-21"
+      "nav_last_date": "2026-12-23"
     },
     "debt_fund": {
       "scheme_code": 101758,
       "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-21"
+      "nav_last_date": "2026-12-23"
     },
     "strict_actual_funds": {
       "start_month": "2006-04",
       "months": 249,
-      "ending_value_inr": 119059511.93940942,
-      "multiple_x": 11.905951193940941,
-      "cagr_pct": 12.696662358897925
+      "ending_value_inr": 118934401.4526129,
+      "multiple_x": 11.893440145261291,
+      "cagr_pct": 12.687388207166928
     },
     "timeline": [
       {
@@ -2953,11 +2953,11 @@
       {
         "month": "2026-12",
         "equity_weight_pct": 73.0,
-        "equity_return_pct": -1.292755441030058,
-        "debt_return_pct": 0.3082696067512991,
+        "equity_return_pct": -1.4359800483816465,
+        "debt_return_pct": 0.309661692281038,
         "equity_source": "ICICI Pru Nifty 50 Index Fund Regular Growth",
         "debt_source": "ICICI Pru Short Term Fund Regular Growth",
-        "end_value": 422834691.28446215
+        "end_value": 422390366.8184927
       }
     ]
   },
@@ -2969,10 +2969,10 @@
         "name": "Anup monthly allocation methodology (reconstructed)",
         "scheme_code": null,
         "start_date": "2000-01-01",
-        "end_date": "2026-12-22",
-        "cagr_pct": 14.89123774550951,
-        "value_of_1cr_inr": 422834691.28446215,
-        "multiple_x": 42.283469128446214,
+        "end_date": "2026-12-24",
+        "cagr_pct": 14.883523729105907,
+        "value_of_1cr_inr": 422390366.8184927,
+        "multiple_x": 42.23903668184927,
         "is_methodology": true,
         "rank": 1
       }
@@ -2992,15 +2992,6 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HDFC ELSS Tax saver",
-        "selected": "HDFC ELSS - Tax Saver Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "SBI Long Term Equity Fund",
-        "error": "no regular-growth match"
-      },
-      {
         "query": "Franklin India Flexi Cap Fund",
         "selected": "Franklin India Flexi Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
@@ -3011,13 +3002,22 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "Nippon India Vision Fund",
-        "selected": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - GROWTH Option",
+        "query": "HDFC ELSS Tax saver",
+        "selected": "HDFC ELSS - Tax Saver Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "SBI Long Term Equity Fund",
+        "error": "no regular-growth match"
       },
       {
         "query": "Nippon India Growth Fund",
         "selected": "Nippon India Growth Mid Cap Fund - Regular Plan - Growth Option",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "Nippon India Vision Fund",
+        "selected": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - GROWTH Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3042,11 +3042,6 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Tata Mid Cap Growth Fund",
-        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
         "query": "Tata ELSS Tax Saver Fund",
         "selected": "Tata ELSS - Tax Saver Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
@@ -3060,17 +3055,27 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Taurus Starshare",
-        "error": "no regular-growth match"
-      },
-      {
         "query": "Tata Large & Mid Cap Fund",
         "selected": "Tata Large & Mid Cap Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
+        "query": "Taurus Starshare",
+        "error": "no regular-growth match"
+      },
+      {
         "query": "Canara Robeco ELSS Tax Saver",
         "selected": "Canara Robeco ELSS - Tax Saver Fund - Regular Plan - GROWTH OPTION",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "LIC MF Large & Mid Cap Fund",
+        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "Tata Mid Cap Growth Fund",
+        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3081,11 +3086,6 @@
       {
         "query": "HSBC Value Fund",
         "selected": "HSBC Value Fund - Regular Plan - Growth",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "LIC MF Large & Mid Cap Fund",
-        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       }
     ],
