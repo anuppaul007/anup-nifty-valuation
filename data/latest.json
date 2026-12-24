@@ -1,18 +1,18 @@
 {
   "schema_version": 4,
   "model_version": "3.13-reliability-1",
-  "generated_at": "2026-12-23T19:38:52+00:00",
+  "generated_at": "2026-12-24T19:34:36+00:00",
   "macro_stale": false,
   "macro_partial": true,
   "nifty": {
-    "date": "2026-12-23",
-    "level": 25526.0,
-    "pe": 20.79,
-    "pb": 3.13,
-    "div_yield": 1.34,
-    "gsec10": 7.2825,
+    "date": "2026-12-24",
+    "level": 25280.4,
+    "pe": 20.59,
+    "pb": 3.1,
+    "div_yield": 1.35,
+    "gsec10": 7.2472,
     "gsec_meta": {
-      "asof": "2026-12-22",
+      "asof": "2026-12-23",
       "source_url": "https://www.rbi.org.in/",
       "source": "RBI dated government bond near 10 years",
       "security": "6.94% GS 2036",
@@ -34,19 +34,19 @@
     "us_real_10y": 2.86,
     "usd_3m_pct": 3.3193801255318123,
     "fed_assets_6m_pct": 0.196766118047198,
-    "vix": 17.35,
-    "brent_3m_pct": -17.120075291962124,
+    "vix": 15.68,
+    "brent_3m_pct": -15.433280791046522,
     "india_reer_bis": 93.76,
     "usd_inr_3m_pct": -3.009697923470056,
-    "india_us_10y_spread": 2.2625,
-    "us_10y": 5.02,
+    "india_us_10y_spread": 2.2172,
+    "us_10y": 5.03,
     "factors": {
       "us_real_10y": {
         "value": 2.86,
-        "z": 2.7021958499047614,
-        "score": -0.9469574020055005,
-        "asof": "2026-12-22",
-        "observations": 993,
+        "z": 2.6856417628858162,
+        "score": -0.9458057004633517,
+        "asof": "2026-12-23",
+        "observations": 994,
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "status": "live"
       },
@@ -69,20 +69,20 @@
         "status": "live"
       },
       "vix": {
-        "value": 17.35,
-        "z": -0.10143584820941326,
-        "score": 0.06752100583789676,
-        "asof": "2026-12-22",
-        "observations": 9343,
+        "value": 15.68,
+        "z": -0.4748636494917976,
+        "score": 0.30640743761741274,
+        "asof": "2026-12-23",
+        "observations": 9344,
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "status": "live"
       },
       "brent_3m_pct": {
-        "value": -17.120075291962124,
-        "z": -0.9717022802823372,
-        "score": 0.5701881038518938,
-        "asof": "2026-12-23",
-        "observations": 754,
+        "value": -15.433280791046522,
+        "z": -0.8916337708437869,
+        "score": 0.5330688694651092,
+        "asof": "2026-12-24",
+        "observations": 755,
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F",
         "status": "live"
       },
@@ -105,23 +105,23 @@
         "status": "cached"
       },
       "india_us_10y_spread": {
-        "value": 2.2625,
-        "z": -0.8446107422651944,
-        "score": -0.5102545244529074,
-        "asof": "2026-12-22",
-        "observations": 993,
+        "value": 2.2172,
+        "z": -0.937988700663851,
+        "score": -0.5548252720519397,
+        "asof": "2026-12-23",
+        "observations": 994,
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "status": "live",
-        "india_asof": "2026-12-22",
+        "india_asof": "2026-12-23",
         "india_source_url": "https://www.rbi.org.in/",
         "history_source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/IND.M.IRLT.PA.....?startPeriod=2012-01&dimensionAtObservation=AllDimensions&format=csvfile"
       },
       "us_10y": {
-        "value": 5.02,
+        "value": 5.03,
         "z": null,
         "score": null,
-        "asof": "2026-12-22",
-        "observations": 993,
+        "asof": "2026-12-23",
+        "observations": 994,
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "status": "live",
         "display_only": true
@@ -143,8 +143,8 @@
       "allocation_effect": "none"
     },
     "blocks": {
-      "global_liquidity": -0.2854547768794913,
-      "india_external_carry": 0.0790778182588023,
+      "global_liquidity": -0.24008772014975768,
+      "india_external_carry": 0.03857153241190519,
       "china_industrial": -0.21651806149302932,
       "relative_em_valuation": null,
       "india_domestic": null
@@ -158,7 +158,7 @@
       "india_domestic": 0.0
     },
     "india_reer_z": null,
-    "india_us_spread_z": -0.8446107422651944,
+    "india_us_spread_z": -0.937988700663851,
     "stale_factors": [
       "usd_3m_pct",
       "india_reer_bis",
@@ -175,7 +175,7 @@
       "india_us_10y_spread": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "us_10y": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
-    "score": -0.1747871146997376,
+    "score": -0.16557762671499696,
     "active_block_weight": 0.5775,
     "block_weight_detail": {
       "global_liquidity": {
@@ -285,17 +285,17 @@
     "allocation_effect": "none",
     "purpose": "separate diagnostic cross-check on fixed-reference valuation core",
     "current": {
-      "pe": 20.79,
-      "pb": 3.13,
-      "dividend_yield": 1.34
+      "pe": 20.59,
+      "pb": 3.1,
+      "dividend_yield": 1.35
     },
     "cheapness_percentiles": {
-      "pe_cheapness": 76.92307692307693,
-      "pb_cheapness": 84.61538461538461,
-      "dividend_yield_cheapness": 58.97435897435898
+      "pe_cheapness": 79.48717948717949,
+      "pb_cheapness": 87.17948717948718,
+      "dividend_yield_cheapness": 64.1025641025641
     },
-    "composite_cheapness": 73.50427350427351,
-    "label": "below typical valuation within current-methodology era",
+    "composite_cheapness": 76.92307692307692,
+    "label": "cheap within current-methodology era",
     "pe_stats": {
       "median": 21.94,
       "q25": 21.12,
@@ -327,15 +327,15 @@
       "observations": 39
     },
     "lens_disagreement": {
-      "spread_pp": 25.641025641025635,
+      "spread_pp": 23.07692307692308,
       "threshold_pp": 60,
       "flagged": false,
       "interpretation": "Review signal: divergent ranks can reflect fundamentals or a data break; this does not prove a break."
     },
     "vs_median_pct": {
-      "pe": -5.241567912488609,
-      "pb": -11.079545454545459,
-      "dividend_yield": 3.076923076923088
+      "pe": -6.153144940747501,
+      "pb": -11.931818181818176,
+      "dividend_yield": 3.8461538461538547
     },
     "ratio_breaks": [
       {
@@ -752,9 +752,9 @@
     ],
     [
       "2026-12",
-      20.79,
-      3.13,
-      1.34
+      20.59,
+      3.1,
+      1.35
     ]
   ],
   "calibration": {
