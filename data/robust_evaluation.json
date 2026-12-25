@@ -378,7 +378,7 @@
     "files": {
       "model.js": "ccd60e5aeaef75e6dee7f84de5410f689dadada23f2ee619bf420d57a6748358",
       "data/retrospective.json": "a703872c8e670e86fd4b87f9c374400c003c49cf59f05179e53538a1823fa09f",
-      "data/latest.json": "c3df7e430b685367a4a39ba842208b69a3b21bd105422143c10267fba0eea7fd",
+      "data/latest.json": "6b14fd5ff3994bb2c3f48f94da96356a556f1dccc7776db339faadeefba41419",
       "validation_policy.json": "e8aa03b832a9f02b522cf902ed622b1ce153f1f2678ba1a3a9bac28df80c678d",
       "robust_evaluation_policy.json": "de75f801957322d0a5e707d42eace524e5fc08548f0e17bc2728a1cf549f5023",
       "research_trial_registry.json": "bff324fd6d0c3be24ac22e87768c4923f12b7069bcb9866858a67f43a033d85b",

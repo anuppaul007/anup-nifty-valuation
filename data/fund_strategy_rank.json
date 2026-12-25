@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "generated_on": "2026-12-24",
+  "generated_on": "2026-12-25",
   "basis": {
     "rebalancing": "monthly using backtest_monthly_2000.csv",
     "taxes_loads_slippage": "excluded",
@@ -13,9 +13,9 @@
     "start_value_inr": 10000000.0,
     "start_date": "2000-01-01",
     "end_date": "2026-12-24",
-    "ending_value_inr": 422390366.8184927,
-    "multiple_x": 42.23903668184927,
-    "cagr_pct": 14.883523729105907,
+    "ending_value_inr": 419474318.72430134,
+    "multiple_x": 41.94743187243014,
+    "cagr_pct": 14.854028290219956,
     "months_used": 324,
     "source_month_counts": {
       "equity_fund": 249,
@@ -27,20 +27,20 @@
       "scheme_code": 101349,
       "name": "ICICI Prudential Nifty 50 Index Fund - Regular Plan - Cumulative",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-23"
+      "nav_last_date": "2026-12-24"
     },
     "debt_fund": {
       "scheme_code": 101758,
       "name": "ICICI Prudential Short Term Fund - Regular Plan - Growth",
       "nav_first_date": "2006-04-02",
-      "nav_last_date": "2026-12-23"
+      "nav_last_date": "2026-12-24"
     },
     "strict_actual_funds": {
       "start_month": "2006-04",
       "months": 249,
-      "ending_value_inr": 118934401.4526129,
-      "multiple_x": 11.893440145261291,
-      "cagr_pct": 12.687388207166928
+      "ending_value_inr": 118113316.35708392,
+      "multiple_x": 11.811331635708392,
+      "cagr_pct": 12.647961827860389
     },
     "timeline": [
       {
@@ -2953,11 +2953,11 @@
       {
         "month": "2026-12",
         "equity_weight_pct": 73.0,
-        "equity_return_pct": -1.4359800483816465,
-        "debt_return_pct": 0.309661692281038,
+        "equity_return_pct": -2.3849811910541585,
+        "debt_return_pct": 0.3432264211646441,
         "equity_source": "ICICI Pru Nifty 50 Index Fund Regular Growth",
         "debt_source": "ICICI Pru Short Term Fund Regular Growth",
-        "end_value": 422390366.8184927
+        "end_value": 419474318.72430134
       }
     ]
   },
@@ -2970,20 +2970,20 @@
         "scheme_code": null,
         "start_date": "2000-01-01",
         "end_date": "2026-12-24",
-        "cagr_pct": 14.883523729105907,
-        "value_of_1cr_inr": 422390366.8184927,
-        "multiple_x": 42.23903668184927,
+        "cagr_pct": 14.854028290219956,
+        "value_of_1cr_inr": 419474318.72430134,
+        "multiple_x": 41.94743187243014,
         "is_methodology": true,
         "rank": 1
       }
     ],
     "errors": [
       {
-        "query": "Franklin India Prima Fund",
+        "query": "Franklin India Bluechip Fund",
         "error": "no regular-growth match"
       },
       {
-        "query": "Franklin India Bluechip Fund",
+        "query": "Franklin India Prima Fund",
         "error": "no regular-growth match"
       },
       {
@@ -3011,11 +3011,6 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "Nippon India Growth Fund",
-        "selected": "Nippon India Growth Mid Cap Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
         "query": "Nippon India Vision Fund",
         "selected": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - GROWTH Option",
         "error": "no NAV close enough to Jan-2000"
@@ -3023,6 +3018,11 @@
       {
         "query": "SBI Contra Fund",
         "selected": "SBI CONTRA FUND - Regular Plan - Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "Nippon India Growth Fund",
+        "selected": "Nippon India Liquid Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3038,6 +3038,11 @@
         "error": "no regular-growth match"
       },
       {
+        "query": "Tata Large & Mid Cap Fund",
+        "selected": "Tata Large & Mid Cap Fund - Regular Plan - Growth Option",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
         "query": "UTI Mastershare Unit Scheme",
         "error": "no regular-growth match"
       },
@@ -3047,20 +3052,12 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "JM Flexicap Fund",
-        "error": "no regular-growth match"
-      },
-      {
-        "query": "Sundaram Diversified Equity",
-        "error": "no regular-growth match"
-      },
-      {
-        "query": "Tata Large & Mid Cap Fund",
-        "selected": "Tata Large & Mid Cap Fund - Regular Plan - Growth Option",
+        "query": "Tata Mid Cap Growth Fund",
+        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "Taurus Starshare",
+        "query": "JM Flexicap Fund",
         "error": "no regular-growth match"
       },
       {
@@ -3069,18 +3066,21 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "LIC MF Large & Mid Cap Fund",
-        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "Tata Mid Cap Growth Fund",
-        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
         "query": "DSP Flexi Cap Fund",
         "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "Sundaram Diversified Equity",
+        "error": "no regular-growth match"
+      },
+      {
+        "query": "Taurus Starshare",
+        "error": "no regular-growth match"
+      },
+      {
+        "query": "LIC MF Large & Mid Cap Fund",
+        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
