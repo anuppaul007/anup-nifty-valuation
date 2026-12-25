@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:34:37+00:00",
+  "generated_at": "2026-12-25T19:22:32+00:00",
   "research_only": true,
   "model_version": "3.13-reliability-1",
   "question": "How fragile is today\u2019s policy allocation to deterministic re-estimation of lens centers/scales within the short current-definition era?",
@@ -12,7 +12,7 @@
     "historical_yield_caveat": "Two calendar-month lag; RBI archived SGL tenor yields before OECD coverage, then OECD monthly long-term yields. Series definitions differ. Publication times and historical vintages are not verified."
   },
   "current_packet": {
-    "generated_at": "2026-12-24T19:34:36+00:00",
+    "generated_at": "2026-12-25T19:22:32+00:00",
     "nifty_date": "2026-12-24",
     "level": 25280.4,
     "pe": 20.59,
@@ -40,7 +40,7 @@
       "earnings_yield_minus_gsec": -0.2993236661347387,
       "dividend_yield": -0.555555555555556
     },
-    "composite_z": -0.828797372172082,
+    "composite_z": -0.8287973721720819,
     "core_equity_pct": 77.17633640218796,
     "earnings_adjustment_pp": -0.9421616698743877,
     "trend_adjustment_pp": 0.0,
@@ -141,7 +141,7 @@
         "earnings_yield_minus_gsec": 0.8389579104794884,
         "dividend_yield": -1.0529088767856296
       },
-      "composite_z": -0.6144483181317484,
+      "composite_z": -0.6144483181317485,
       "core_equity_pct": 71.01567889940297,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,

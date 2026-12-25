@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "model_version": "3.13-reliability-1",
-  "generated_at": "2026-12-24T19:34:36+00:00",
+  "generated_at": "2026-12-25T19:22:32+00:00",
   "macro_stale": false,
   "macro_partial": true,
   "nifty": {
@@ -31,22 +31,22 @@
     "score": -0.1570269449790646
   },
   "macro": {
-    "us_real_10y": 2.86,
+    "us_real_10y": 2.87,
     "usd_3m_pct": 3.3193801255318123,
     "fed_assets_6m_pct": 0.196766118047198,
-    "vix": 15.68,
-    "brent_3m_pct": -15.433280791046522,
+    "vix": 14.82,
+    "brent_3m_pct": -12.96011951938032,
     "india_reer_bis": 93.76,
     "usd_inr_3m_pct": -3.009697923470056,
-    "india_us_10y_spread": 2.2172,
-    "us_10y": 5.03,
+    "india_us_10y_spread": 2.2072000000000003,
+    "us_10y": 5.04,
     "factors": {
       "us_real_10y": {
-        "value": 2.86,
-        "z": 2.6856417628858162,
-        "score": -0.9458057004633517,
-        "asof": "2026-12-23",
-        "observations": 994,
+        "value": 2.87,
+        "z": 2.7025557989335085,
+        "score": -0.9469821780686228,
+        "asof": "2026-12-24",
+        "observations": 995,
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "status": "live"
       },
@@ -69,18 +69,18 @@
         "status": "live"
       },
       "vix": {
-        "value": 15.68,
-        "z": -0.4748636494917976,
-        "score": 0.30640743761741274,
-        "asof": "2026-12-23",
-        "observations": 9344,
+        "value": 14.82,
+        "z": -0.667705113572013,
+        "score": 0.4178932139926438,
+        "asof": "2026-12-24",
+        "observations": 9345,
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "status": "live"
       },
       "brent_3m_pct": {
-        "value": -15.433280791046522,
-        "z": -0.8916337708437869,
-        "score": 0.5330688694651092,
+        "value": -12.96011951938032,
+        "z": -0.7758353654967332,
+        "score": 0.4755543210926722,
         "asof": "2026-12-24",
         "observations": 755,
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F",
@@ -105,11 +105,11 @@
         "status": "cached"
       },
       "india_us_10y_spread": {
-        "value": 2.2172,
-        "z": -0.937988700663851,
-        "score": -0.5548252720519397,
-        "asof": "2026-12-23",
-        "observations": 994,
+        "value": 2.2072000000000003,
+        "z": -0.9586019365134435,
+        "score": -0.5642646018261408,
+        "asof": "2026-12-24",
+        "observations": 995,
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "status": "live",
         "india_asof": "2026-12-23",
@@ -117,11 +117,11 @@
         "history_source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/IND.M.IRLT.PA.....?startPeriod=2012-01&dimensionAtObservation=AllDimensions&format=csvfile"
       },
       "us_10y": {
-        "value": 5.03,
+        "value": 5.04,
         "z": null,
         "score": null,
-        "asof": "2026-12-23",
-        "observations": 994,
+        "asof": "2026-12-24",
+        "observations": 995,
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "status": "live",
         "display_only": true
@@ -143,8 +143,8 @@
       "allocation_effect": "none"
     },
     "blocks": {
-      "global_liquidity": -0.24008772014975768,
-      "india_external_carry": 0.03857153241190519,
+      "global_liquidity": -0.21977237588203738,
+      "india_external_carry": 0.0029093561295753544,
       "china_industrial": -0.21651806149302932,
       "relative_em_valuation": null,
       "india_domestic": null
@@ -158,7 +158,7 @@
       "india_domestic": 0.0
     },
     "india_reer_z": null,
-    "india_us_spread_z": -0.937988700663851,
+    "india_us_spread_z": -0.9586019365134435,
     "stale_factors": [
       "usd_3m_pct",
       "india_reer_bis",
@@ -175,7 +175,7 @@
       "india_us_10y_spread": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "us_10y": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
-    "score": -0.16557762671499696,
+    "score": -0.1656258805930359,
     "active_block_weight": 0.5775,
     "block_weight_detail": {
       "global_liquidity": {
