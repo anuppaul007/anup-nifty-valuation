@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T14:55:03+00:00",
-  "source_commit": "935106557f3c401397502bbde5be968dff06da88",
+  "checked_at": "2026-12-26T20:08:37+00:00",
+  "source_commit": "f1fce3d62dd18c1df838319a1c7db9eedfb5d7e0",
   "packet_generated_at": "2026-12-25T19:22:32+00:00",
-  "status": "attention_required",
+  "status": "healthy",
   "checks": [
     {
       "name": "packet_freshness",
       "ok": true,
-      "detail": "Packet age 19.54 hours; maximum 72 hours"
+      "detail": "Packet age 24.77 hours; maximum 72 hours"
     },
     {
       "name": "published_bytes",
-      "ok": false,
-      "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "detail": "Pinned commit API, raw source and checkout bytes match: 6b14fd5ff3994bb2c3f48f94da96356a556f1dccc7776db339faadeefba41419"
     },
     {
       "name": "refresh_workflow",
