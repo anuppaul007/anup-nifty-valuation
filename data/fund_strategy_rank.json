@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "generated_on": "2026-12-25",
+  "generated_on": "2026-12-29",
   "basis": {
     "rebalancing": "monthly using backtest_monthly_2000.csv",
     "taxes_loads_slippage": "excluded",
@@ -12,10 +12,10 @@
   "strategy": {
     "start_value_inr": 10000000.0,
     "start_date": "2000-01-01",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-29",
     "ending_value_inr": 419474318.72430134,
     "multiple_x": 41.94743187243014,
-    "cagr_pct": 14.854028290219956,
+    "cagr_pct": 14.845961658478668,
     "months_used": 324,
     "source_month_counts": {
       "equity_fund": 249,
@@ -2969,8 +2969,8 @@
         "name": "Anup monthly allocation methodology (reconstructed)",
         "scheme_code": null,
         "start_date": "2000-01-01",
-        "end_date": "2026-12-24",
-        "cagr_pct": 14.854028290219956,
+        "end_date": "2026-12-29",
+        "cagr_pct": 14.845961658478668,
         "value_of_1cr_inr": 419474318.72430134,
         "multiple_x": 41.94743187243014,
         "is_methodology": true,
@@ -2987,8 +2987,8 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "HDFC Large Cap Fund",
-        "selected": "HDFC Focused Large-Cap Fund-Growth",
+        "query": "HDFC Flexi Cap Fund",
+        "selected": "HDFC Flexi Cap Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -2997,9 +2997,8 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HDFC Flexi Cap Fund",
-        "selected": "HDFC Flexi Cap Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
+        "query": "SBI Long Term Equity Fund",
+        "error": "no regular-growth match"
       },
       {
         "query": "HDFC ELSS Tax saver",
@@ -3007,17 +3006,8 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "SBI Long Term Equity Fund",
-        "error": "no regular-growth match"
-      },
-      {
         "query": "Nippon India Vision Fund",
         "selected": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - GROWTH Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "SBI Contra Fund",
-        "selected": "SBI CONTRA FUND - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
@@ -3026,15 +3016,12 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
+        "query": "SBI Contra Fund",
+        "selected": "SBI CONTRA FUND - Regular Plan - Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
         "query": "Aditya Birla Sun Life Tax Relief 96",
-        "error": "no regular-growth match"
-      },
-      {
-        "query": "Kotak Bluechip Fund",
-        "error": "no regular-growth match"
-      },
-      {
-        "query": "ICICI Prudential Multicap Fund",
         "error": "no regular-growth match"
       },
       {
@@ -3043,32 +3030,26 @@
         "error": "no NAV close enough to Jan-2000"
       },
       {
+        "query": "HDFC Large Cap Fund",
+        "selected": "HDFC Focused Large-Cap Fund-Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "ICICI Prudential Multicap Fund",
+        "error": "no regular-growth match"
+      },
+      {
         "query": "UTI Mastershare Unit Scheme",
         "error": "no regular-growth match"
       },
       {
-        "query": "Tata ELSS Tax Saver Fund",
-        "selected": "Tata ELSS - Tax Saver Fund - Regular Plan - Growth Option",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "Tata Mid Cap Growth Fund",
-        "selected": "Tata Mid Cap Fund - Regular Plan - Growth Option",
+        "query": "LIC MF Large & Mid Cap Fund",
+        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
         "query": "JM Flexicap Fund",
         "error": "no regular-growth match"
-      },
-      {
-        "query": "Canara Robeco ELSS Tax Saver",
-        "selected": "Canara Robeco ELSS - Tax Saver Fund - Regular Plan - GROWTH OPTION",
-        "error": "no NAV close enough to Jan-2000"
-      },
-      {
-        "query": "DSP Flexi Cap Fund",
-        "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
-        "error": "no NAV close enough to Jan-2000"
       },
       {
         "query": "Sundaram Diversified Equity",
@@ -3079,13 +3060,30 @@
         "error": "no regular-growth match"
       },
       {
-        "query": "LIC MF Large & Mid Cap Fund",
-        "selected": "LIC MF Large & Mid Cap Fund - Regular Plan - Growth",
+        "query": "HSBC Value Fund",
+        "selected": "HSBC Value Fund - Regular Plan - Growth",
         "error": "no NAV close enough to Jan-2000"
       },
       {
-        "query": "HSBC Value Fund",
-        "selected": "HSBC Value Fund - Regular Plan - Growth",
+        "query": "DSP Flexi Cap Fund",
+        "selected": "DSP Flexi Cap Fund - Regular Plan - Growth",
+        "error": "no NAV close enough to Jan-2000"
+      },
+      {
+        "query": "Tata Mid Cap Growth Fund",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
+      },
+      {
+        "query": "Canara Robeco ELSS Tax Saver",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
+      },
+      {
+        "query": "Kotak Bluechip Fund",
+        "error": "RuntimeError: GET failed https://api.mfapi.in/mf/search: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=25)"
+      },
+      {
+        "query": "Tata ELSS Tax Saver Fund",
+        "selected": "Tata ELSS - Tax Saver Fund - Regular Plan - Growth Option",
         "error": "no NAV close enough to Jan-2000"
       }
     ],
