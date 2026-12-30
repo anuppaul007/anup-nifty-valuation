@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "model_version": "3.13-reliability-1",
-  "evaluated_at": "2026-12-29T20:50:55+00:00",
+  "evaluated_at": "2026-12-30T20:19:15+00:00",
   "evaluation_clock": "Packet generation time; current live eligibility is rechecked in the browser and watchdog",
   "source_hashes": {
     "model.js": "ccd60e5aeaef75e6dee7f84de5410f689dadada23f2ee619bf420d57a6748358",
     "valuation.js": "c9c03169e3ebf0ec54f65eade464e6356eb61f23e7d981716007304d3c328d70",
     "requirements.txt": "55eb714fe8d1d1760cde481e35fa820b3ba14f880c86e7802c2c6c838587e093",
-    "data/latest.json": "1866248120fb1305b38dd7c01c0b8f47fa7219bf14703757e00bb524abf93e3d",
+    "data/latest.json": "35b13b3d298995a9fc0df663e57ab7faa60302caa4d464cbc04f6a53da79a87c",
     "data/pb_calibration_v3_10.json": "e1766dfe82f97b5a5ec9d24cd7f646febabe4a692b5a571e2f27983f3a1409f5",
     "robust_evaluation_policy.json": "de75f801957322d0a5e707d42eace524e5fc08548f0e17bc2728a1cf549f5023",
     "validation_policy.json": "e8aa03b832a9f02b522cf902ed622b1ce153f1f2678ba1a3a9bac28df80c678d",
@@ -35,88 +35,88 @@
   },
   "current_formula_comparison": {
     "scope": "Same current inputs; formula effect only, not a historical return test",
-    "old_pb_z": -0.6914709656801502,
-    "new_pb_z": -1.500711700362311,
-    "old_core_equity_pct": 70.70982723943467,
-    "new_core_equity_pct": 76.87012531794785,
-    "old_policy_equity_pct": 69.76766556956028,
-    "new_policy_equity_pct": 75.92796364807346,
-    "change_pp": 6.160298078513179
+    "old_pb_z": -0.7653501872624379,
+    "new_pb_z": -1.6172027371405664,
+    "old_core_equity_pct": 72.28429145456307,
+    "new_core_equity_pct": 78.54110028936489,
+    "old_policy_equity_pct": 71.34212978468868,
+    "new_policy_equity_pct": 77.5989386194905,
+    "change_pp": 6.2568088348018165
   },
   "valuation_sensitivity": {
     "model_version": "3.13-reliability-1",
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "anchors": [
       {
         "label": "Below-reference boundary",
         "z": -0.674,
-        "index_level": 25628.417281980106
+        "index_level": 25585.559810485305
       },
       {
         "label": "Model reference centre",
         "z": 0,
-        "index_level": 27354.993613239752
+        "index_level": 27309.426326765784
       },
       {
         "label": "Above-reference boundary",
         "z": 0.674,
-        "index_level": 29190.381078698945
+        "index_level": 29142.06168819672
       }
     ],
     "reference_sensitivity": [
       {
         "fair_pe": 18,
-        "equity_pct": 54.22225955398475,
-        "valuation_z": -0.1433398822935398
+        "equity_pct": 56.47300196891693,
+        "valuation_z": -0.20649699175932368
       },
       {
         "fair_pe": 22.44,
-        "equity_pct": 75.92796364807346,
-        "valuation_z": -0.8174289511194508
+        "equity_pct": 77.5989386194905,
+        "valuation_z": -0.8805860605852348
       },
       {
         "fair_pe": 26,
-        "equity_pct": 87.83807321084485,
-        "valuation_z": -1.357914781078965
+        "equity_pct": 88.89013533980723,
+        "valuation_z": -1.4210718905447486
       }
     ],
     "earnings_sensitivity": [
       {
         "earnings_change_pct": -20,
-        "pe": 25.737499999999997,
-        "equity_pct": 18.718579422288535
+        "pe": 25.537499999999998,
+        "equity_pct": 20.330461209241847
       },
       {
         "earnings_change_pct": -10,
-        "pe": 22.877777777777776,
-        "equity_pct": 48.50052071702936
+        "pe": 22.7,
+        "equity_pct": 50.81212760205172
       },
       {
         "earnings_change_pct": 0,
-        "pe": 20.59,
-        "equity_pct": 75.92796364807346
+        "pe": 20.43,
+        "equity_pct": 77.5989386194905
       },
       {
         "earnings_change_pct": 10,
-        "pe": 18.718181818181815,
-        "equity_pct": 91.00643529118979
+        "pe": 18.57272727272727,
+        "equity_pct": 91.85255114444861
       }
     ],
     "drawdown_scenarios": [
       {
         "equity_return_pct": -20,
         "debt_return_pct": 0,
-        "portfolio_return_pct": -15.185592729614692
+        "portfolio_return_pct": -15.5197877238981
       },
       {
         "equity_return_pct": -35,
         "debt_return_pct": 0,
-        "portfolio_return_pct": -26.57478727682571
+        "portfolio_return_pct": -27.159628516821673
       },
       {
         "equity_return_pct": -50,
         "debt_return_pct": 0,
-        "portfolio_return_pct": -37.96398182403673
+        "portfolio_return_pct": -38.79946930974525
       }
     ],
     "assumptions": "Conditional on unchanged index-implied earnings, book value, dividends and bond yield. Reference boundaries are model conventions, not intrinsic-value estimates or statistical confidence intervals. Sensitivities hold the earnings overlay and trend regime fixed; they are not future signals.",
