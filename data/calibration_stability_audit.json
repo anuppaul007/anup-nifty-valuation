@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:19:16+00:00",
+  "generated_at": "2026-12-31T20:36:14+00:00",
   "research_only": true,
   "model_version": "3.13-reliability-1",
   "question": "How fragile is today\u2019s policy allocation to deterministic re-estimation of lens centers/scales within the short current-definition era?",
@@ -12,14 +12,14 @@
     "historical_yield_caveat": "Two calendar-month lag; RBI archived SGL tenor yields before OECD coverage, then OECD monthly long-term yields. Series definitions differ. Publication times and historical vintages are not verified."
   },
   "current_packet": {
-    "generated_at": "2026-12-30T20:19:15+00:00",
-    "nifty_date": "2026-12-30",
-    "level": 25078.65,
-    "pe": 20.43,
-    "pb": 3.08,
-    "dividend_yield": 1.36,
-    "gsec10": 7.3052,
-    "gsec_asof": "2026-12-29"
+    "generated_at": "2026-12-31T20:36:14+00:00",
+    "nifty_date": "2026-12-31",
+    "level": 25309.9,
+    "pe": 20.65,
+    "pb": 3.11,
+    "dividend_yield": 1.35,
+    "gsec10": 7.2699,
+    "gsec_asof": "2026-12-30"
   },
   "production_reproduction": {
     "centers": {
@@ -35,16 +35,16 @@
       "dividend_yield": 0.18
     },
     "current_z": {
-      "pe": -0.9663461538461545,
-      "pb_log_profitability": -1.6172027371405662,
-      "earnings_yield_minus_gsec": -0.27080372001957964,
-      "dividend_yield": -0.6111111111111117
+      "pe": -0.8605769230769243,
+      "pb_log_profitability": -1.452092133962998,
+      "earnings_yield_minus_gsec": -0.2467357315807682,
+      "dividend_yield": -0.555555555555556
     },
-    "composite_z": -0.8805860605852347,
-    "core_equity_pct": 78.54110028936489,
+    "composite_z": -0.7902867215195924,
+    "core_equity_pct": 76.12948653066414,
     "earnings_adjustment_pp": -0.9421616698743877,
     "trend_adjustment_pp": 0.0,
-    "policy_equity_pct": 77.5989386194905
+    "policy_equity_pct": 75.18732486078974
   },
   "full_36_descriptive_recalibration": {
     "centers": {
@@ -62,32 +62,32 @@
   },
   "leave_six_month_block_out": {
     "variants": 6,
-    "min_policy_equity_pct": 72.18922087498845,
-    "max_policy_equity_pct": 85.70955915113247,
-    "range_pp": 13.520338276144017,
-    "min_change_vs_production_pp": -5.409717744502046,
-    "max_change_vs_production_pp": 8.11062053164197
+    "min_policy_equity_pct": 68.03217475341702,
+    "max_policy_equity_pct": 82.34212989331593,
+    "range_pp": 14.309955139898904,
+    "min_change_vs_production_pp": -7.1551501073727195,
+    "max_change_vs_production_pp": 7.154805032526184
   },
   "one_lens_at_a_time_leave_block_sensitivity": {
     "pe": {
-      "min_change_pp": 2.775017215151294,
-      "max_change_pp": 7.333282599330914,
-      "max_abs_change_pp": 7.333282599330914
+      "min_change_pp": 2.2542125286039436,
+      "max_change_pp": 6.906836872318934,
+      "max_abs_change_pp": 6.906836872318934
     },
     "pb_log_profitability": {
-      "min_change_pp": -0.8864666618393926,
-      "max_change_pp": 4.991324644680205,
-      "max_abs_change_pp": 4.991324644680205
+      "min_change_pp": -0.8452711768632923,
+      "max_change_pp": 5.0412083358680775,
+      "max_abs_change_pp": 5.0412083358680775
     },
     "earnings_yield_minus_gsec": {
-      "min_change_pp": -10.78685160430365,
-      "max_change_pp": -5.984264062924595,
-      "max_abs_change_pp": 10.78685160430365
+      "min_change_pp": -11.635055252719049,
+      "max_change_pp": -6.51809722121186,
+      "max_abs_change_pp": 11.635055252719049
     },
     "dividend_yield": {
-      "min_change_pp": 1.2551059524515438,
-      "max_change_pp": 1.5520486607191657,
-      "max_abs_change_pp": 1.5520486607191657
+      "min_change_pp": 1.088858927435325,
+      "max_change_pp": 1.4164876835928197,
+      "max_abs_change_pp": 1.4164876835928197
     }
   },
   "variants": [
@@ -108,16 +108,16 @@
         "dividend_yield": 0.07223237108179938
       },
       "current_z": {
-        "pe": -1.4802441444140417,
-        "pb_log_profitability": -1.6172027371405675,
-        "earnings_yield_minus_gsec": 0.6811278100567331,
-        "dividend_yield": -1.107536673680617
+        "pe": -1.2747843893534188,
+        "pb_log_profitability": -1.4520921339629995,
+        "earnings_yield_minus_gsec": 0.7277829859270631,
+        "dividend_yield": -0.9690945894705398
       },
-      "composite_z": -0.7945150020635748,
-      "core_equity_pct": 76.24574722811455,
+      "composite_z": -0.6568767510165373,
+      "core_equity_pct": 72.29810715241139,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 75.30358555824016
+      "policy_equity_pct": 71.355945482537
     },
     {
       "name": "leave_months_01_06_out",
@@ -136,16 +136,16 @@
         "dividend_yield": 0.071231235345801
       },
       "current_z": {
-        "pe": -1.3988040777545183,
-        "pb_log_profitability": -1.5283201665584947,
-        "earnings_yield_minus_gsec": 0.901021865799678,
-        "dividend_yield": -1.1932967270237134
+        "pe": -1.1989749237895881,
+        "pb_log_profitability": -1.3695762081825156,
+        "earnings_yield_minus_gsec": 0.9533976505603393,
+        "dividend_yield": -1.0529088767856296
       },
-      "composite_z": -0.6849940820299443,
-      "core_equity_pct": 73.13138254486284,
+      "composite_z": -0.5487980228347016,
+      "core_equity_pct": 68.97433642329142,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 72.18922087498845
+      "policy_equity_pct": 68.03217475341702
     },
     {
       "name": "leave_months_07_12_out",
@@ -164,16 +164,16 @@
         "dividend_yield": 0.069423018917039
       },
       "current_z": {
-        "pe": -1.4159829077514619,
-        "pb_log_profitability": -1.596739599222372,
-        "earnings_yield_minus_gsec": 0.8392409401791614,
-        "dividend_yield": -1.0803333126383554
+        "pe": -1.2089953730635419,
+        "pb_log_profitability": -1.4115928468699974,
+        "earnings_yield_minus_gsec": 0.8880254419916084,
+        "dividend_yield": -0.9362888709532411
       },
-      "composite_z": -0.7160429698327565,
-      "core_equity_pct": 74.03578141185649,
+      "composite_z": -0.5713874506677932,
+      "core_equity_pct": 69.68433485195068,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 73.0936197419821
+      "policy_equity_pct": 68.74217318207629
     },
     {
       "name": "leave_months_13_18_out",
@@ -192,16 +192,16 @@
         "dividend_yield": 0.06700663317082042
       },
       "current_z": {
-        "pe": -1.5891108734379726,
-        "pb_log_profitability": -1.5918330615383514,
-        "earnings_yield_minus_gsec": 0.7077959185117425,
-        "dividend_yield": -1.1939116504489276
+        "pe": -1.3685402790175614,
+        "pb_log_profitability": -1.4293126113112462,
+        "earnings_yield_minus_gsec": 0.7538312274107093,
+        "dividend_yield": -1.0446726941428117
       },
-      "composite_z": -0.8228883335866837,
-      "core_equity_pct": 77.01747107706105,
+      "composite_z": -0.6802190923412087,
+      "core_equity_pct": 72.99082067383713,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 76.07530940718665
+      "policy_equity_pct": 72.04865900396274
     },
     {
       "name": "leave_months_19_24_out",
@@ -220,16 +220,16 @@
         "dividend_yield": 0.0743744281023764
       },
       "current_z": {
-        "pe": -1.3990107161931529,
-        "pb_log_profitability": -1.5599839186644329,
-        "earnings_yield_minus_gsec": 0.4519266524211709,
-        "dividend_yield": -1.1428659307873625
+        "pe": -1.2072460074314757,
+        "pb_log_profitability": -1.406302729682942,
+        "earnings_yield_minus_gsec": 0.5000987468193906,
+        "dividend_yield": -1.0084111154006141
       },
-      "composite_z": -0.8299029388173043,
-      "core_equity_pct": 77.20598846261308,
+      "composite_z": -0.6995378654151816,
+      "core_equity_pct": 73.55709558965303,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 76.26382679273868
+      "policy_equity_pct": 72.61493391977864
     },
     {
       "name": "leave_months_25_30_out",
@@ -248,16 +248,16 @@
         "dividend_yield": 0.07770385375828467
       },
       "current_z": {
-        "pe": -1.320302492387245,
-        "pb_log_profitability": -1.4885655852997444,
-        "earnings_yield_minus_gsec": 0.41011585826876185,
-        "dividend_yield": -1.1582437118236804
+        "pe": -1.127301463599742,
+        "pb_log_profitability": -1.3365883742712874,
+        "earnings_yield_minus_gsec": 0.4538312260898171,
+        "dividend_yield": -1.0295499660654936
       },
-      "composite_z": -0.8010755344661569,
-      "core_equity_pct": 76.42549224196954,
+      "composite_z": -0.6727822751866828,
+      "core_equity_pct": 72.77112687570985,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 75.48333057209514
+      "policy_equity_pct": 71.82896520583546
     },
     {
       "name": "leave_months_31_36_out",
@@ -276,16 +276,16 @@
         "dividend_yield": 0.07140183626645903
       },
       "current_z": {
-        "pe": -1.9813958374648952,
-        "pb_log_profitability": -2.410194532250835,
-        "earnings_yield_minus_gsec": 0.43395068473830767,
-        "dividend_yield": -1.1204193643067415
+        "pe": -1.7365042171040668,
+        "pb_log_profitability": -2.1967930450135382,
+        "earnings_yield_minus_gsec": 0.48020667171626563,
+        "dividend_yield": -0.9803669437683988
       },
-      "composite_z": -1.2408674898014305,
-      "core_equity_pct": 86.65172082100686,
+      "composite_z": -1.0780254939437524,
+      "core_equity_pct": 83.28429156319032,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 85.70955915113247
+      "policy_equity_pct": 82.34212989331593
     },
     {
       "name": "first_18_only",
@@ -304,16 +304,16 @@
         "dividend_yield": 0.08294911425419538
       },
       "current_z": {
-        "pe": -1.7601683753706439,
-        "pb_log_profitability": -2.442564525818707,
-        "earnings_yield_minus_gsec": -0.8660768819266221,
-        "dividend_yield": -1.085002544140465
+        "pe": -1.5568943372700983,
+        "pb_log_profitability": -2.2570710427925755,
+        "earnings_yield_minus_gsec": -0.8119629650159484,
+        "dividend_yield": -0.9644467059026354
       },
-      "composite_z": -1.5863315400609503,
-      "core_equity_pct": 92.28575992225207,
+      "composite_z": -1.4435469704991803,
+      "core_equity_pct": 90.19096159019075,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 91.34359825237767
+      "policy_equity_pct": 89.24879992031636
     },
     {
       "name": "last_18_only",
@@ -332,16 +332,16 @@
         "dividend_yield": 0.058362426607417334
       },
       "current_z": {
-        "pe": -1.4852756281768846,
-        "pb_log_profitability": -1.4938993725509517,
-        "earnings_yield_minus_gsec": 2.103985452596646,
-        "dividend_yield": -1.199401808133586
+        "pe": -1.254349382099914,
+        "pb_log_profitability": -1.295946741204526,
+        "earnings_yield_minus_gsec": 2.208434592326958,
+        "dividend_yield": -1.028058692685931
       },
-      "composite_z": -0.32400218592122954,
-      "core_equity_pct": 61.52675088851465,
+      "composite_z": -0.14796525421222256,
+      "core_equity_pct": 55.329983758122815,
       "earnings_adjustment_pp": -0.9421616698743877,
       "trend_adjustment_pp": 0.0,
-      "policy_equity_pct": 60.58458921864026
+      "policy_equity_pct": 54.38782208824843
     }
   ],
   "interpretation_guardrail": "These deterministic recalibrations quantify assumption fragility only. They are not confidence intervals, intrinsic-value estimates, optimized parameters, or alternative live candidates. The historical yield series differs from the current daily RBI security-yield proxy, so gap sensitivity carries an additional definition mismatch.",
